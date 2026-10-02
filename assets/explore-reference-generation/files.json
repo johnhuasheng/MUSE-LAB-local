@@ -1,0 +1,207 @@
+{
+  "created": "2026-09-30",
+  "styles": [
+    {
+      "id": "glass-kbeauty",
+      "name": "韩系水光",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-f37b5cd9-4a39-4011-904e-1d581d91f6a4.png"
+    },
+    {
+      "id": "espresso-matte",
+      "name": "浓缩咖啡",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-ede7f2ca-b478-48df-899b-937aa7cd13e0.png"
+    },
+    {
+      "id": "olive-latte",
+      "name": "橄榄拿铁",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-443aad14-cf07-47c2-ae2d-378061444a47.png"
+    },
+    {
+      "id": "mushroom-wash",
+      "name": "矿石灰米",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-92dbe23b-476a-4eb5-b0e6-4c3329bb978d.png"
+    },
+    {
+      "id": "anti-blush",
+      "name": "冷裸克制",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b9f96142-d3c3-4c36-9837-00ab2fe4b32e.png"
+    },
+    {
+      "id": "balmy-taupe",
+      "name": "润缎灰棕",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-cfb4a556-bc8d-45f7-9a95-fe65e7ba1d21.png"
+    },
+    {
+      "id": "grey-office",
+      "name": "冷灰职场",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-2b31234f-bab3-4198-8297-45e040de1d98.png"
+    },
+    {
+      "id": "cinnamon-monochrome",
+      "name": "肉桂同色",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-74cee475-ee79-4920-8410-4aaf3ce026ce.png"
+    },
+    {
+      "id": "mocha-liner",
+      "name": "摩卡细翼",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-e6a181c2-a6e5-4625-9bce-7d0633410265.png"
+    },
+    {
+      "id": "ginger-carrot",
+      "name": "姜橘元气",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-266ec813-90ef-490b-80e6-0ccbae56b84c.png"
+    },
+    {
+      "id": "bridal-champagne",
+      "name": "香槟新娘",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c6d4249d-180c-4f7b-910e-08b8d6acb7ed.png"
+    },
+    {
+      "id": "bridal-rose",
+      "name": "玫金新娘",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b78107cc-0693-4ef2-b322-d7e1b21e9461.png"
+    },
+    {
+      "id": "bridal-pearl",
+      "name": "珍珠清雅",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-dd38048a-fd17-4b88-86b1-5cf9d1a5eff9.png"
+    },
+    {
+      "id": "ballet-rose",
+      "name": "芭蕾柔粉",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-42fc6d6b-7f27-4370-9d87-0aafc1f1ffbe.png"
+    },
+    {
+      "id": "lavender-milk",
+      "name": "薰衣草奶雾",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-1ff2997f-349f-4f8d-bb06-334894b4c6f0.png"
+    },
+    {
+      "id": "lychee-jelly",
+      "name": "荔枝冻粉",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b0121ff6-ddc9-4563-898d-124874b55d83.png"
+    },
+    {
+      "id": "cranberry-flush",
+      "name": "蔓越莓气色",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-bfe87d2a-b3fa-49bc-ad8e-427c18a2f29a.png"
+    },
+    {
+      "id": "apricot-drape",
+      "name": "杏色颊影",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c58c5861-c67c-409c-9fce-97ac8adcdbac.png"
+    },
+    {
+      "id": "new-chinese-vermilion",
+      "name": "新中式朱砂",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-90a43388-7583-4861-802c-67f851d0dab4.png"
+    },
+    {
+      "id": "ink-orchid",
+      "name": "水墨兰灰",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-4156c1a4-2026-4fdf-8084-6498ab6263d9.png"
+    },
+    {
+      "id": "osmanthus-gold",
+      "name": "桂花鎏金",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b4fe587a-36e5-40b6-9521-e380125aa9cb.png"
+    },
+    {
+      "id": "retro-hongkong",
+      "name": "港风浓颜",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-eb44c8c1-f1f1-45fb-bac0-e4b9e3dc647b.png"
+    },
+    {
+      "id": "hollywood-ruby",
+      "name": "好莱坞红宝石",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-9ce0ec45-999c-4d21-9bf3-10b5a4565e99.png"
+    },
+    {
+      "id": "nineties-brown",
+      "name": "九零棕唇",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-0256555d-4694-4d94-b573-729b8cfaf3c4.png"
+    },
+    {
+      "id": "pinup-wing",
+      "name": "复古细翼",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-3fe0660a-9b01-4742-85f2-5eea6f2fabd4.png"
+    },
+    {
+      "id": "sixties-mod",
+      "name": "六零摩登",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-44af3fe7-72f5-4051-a060-aedc8e52d1b9.png"
+    },
+    {
+      "id": "stained-glass-berry",
+      "name": "莓色彩玻",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-e354e4ff-2d05-4f4a-b478-9731e02bf76b.png"
+    },
+    {
+      "id": "ghost-lash-red",
+      "name": "裸睫红唇",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-4faf4d60-42c8-413f-b9ac-0c4ce8a81c5d.png"
+    },
+    {
+      "id": "oxblood-velvet",
+      "name": "牛血丝绒",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-4ba7df47-e6f0-4698-a95a-6c910c0588c5.png"
+    },
+    {
+      "id": "soft-smoke-chocolate",
+      "name": "巧克力柔烟",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-707726c0-d8c0-468d-b2d3-2a64d22c4902.png"
+    },
+    {
+      "id": "denim-wash",
+      "name": "丹宁薄蓝",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-41e096fb-502c-40b1-ad81-d70766949985.png"
+    },
+    {
+      "id": "blue-lash",
+      "name": "宝蓝睫光",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-5d8aa243-5e15-43d1-b2eb-8e1f22f3ed13.png"
+    },
+    {
+      "id": "icy-inner-corner",
+      "name": "冰点内角",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-5e0b1b5d-3b69-45f7-847b-f8266886fa0b.png"
+    },
+    {
+      "id": "teal-gradient",
+      "name": "孔雀蓝绿",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-84d5be34-2709-4fb4-9720-cb3e83f3c7ac.png"
+    },
+    {
+      "id": "mint-liner",
+      "name": "薄荷细线",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-68bdb186-40d2-4900-911e-452590a2676e.png"
+    },
+    {
+      "id": "coral-pop",
+      "name": "珊瑚亮跳",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-cefb8b33-dee8-4321-8fe2-78a436d59f78.png"
+    },
+    {
+      "id": "magenta-halo",
+      "name": "洋红环晕",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-993439eb-7ad8-4f39-8d74-0d4af9fb8a7b.png"
+    },
+    {
+      "id": "copper-rose-chrome",
+      "name": "玫铜金属",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-2fde2aab-cd66-459b-a0e4-a4adeb2d7abf.png"
+    },
+    {
+      "id": "lemon-yellow",
+      "name": "柠檬轻彩",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-bdf51906-985c-466a-83b7-606838868493.png"
+    },
+    {
+      "id": "pink-graphic",
+      "name": "粉色折线",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6d124f7e-c7f8-470b-b691-db95b08965de.png",
+      "initialSource": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-907f58fb-0435-4682-8dd0-87665bbaa9af.png",
+      "revisionNote": "视觉检查后用图像模型强化粉色负空间折线；初次图保存在 attempts/pink-graphic-initial.png。"
+    }
+  ]
+}

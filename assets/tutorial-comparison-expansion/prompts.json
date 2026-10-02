@@ -1,0 +1,121 @@
+[
+  {
+    "id": "daily-baby-lion",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with light-medium warm beige skin, dark shoulder-length straight hair, soft oval face. LEFT genuinely bare natural face, no eyeliner, no blush, natural lip. RIGHT realistic light commuter makeup: thin even base not masking pores; taupe narrow eyeshadow and dark brown lash-root line; naturally brushed brown brows, restrained peach-rose blush on cheeks, visibly muted rose velvet lips with original outline. Same hair in both. Clear but moderate difference, not glam.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b7b56c60-6a8f-4f16-b11e-5310796dad21.png",
+    "file": "daily-baby-lion.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "low-bun-xiaochen",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Hair styling comparison only. Adult woman with medium beige skin and dark brown straight shoulder-blade length hair, viewed at exactly the same rear three-quarter angle in BOTH panels, face partially visible and unchanged. LEFT hair is a simple tight low ponytail lying flat against back of head, not a bun. RIGHT a clearly visible rounded LOW bun at the nape, looped and wrapped hair, neat tucked ends, lightly released surface strands and rounded back-of-head volume. Bun must be fully in frame. Same skin and makeup, no glamour cosmetics added.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-2bf2268c-4368-42d3-bef6-eab8e0a71615.png",
+    "file": "low-bun-xiaochen.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "natural-brows-yuyuyu",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with medium-light beige skin, natural brown eyes and dark hair tucked behind ears. Close enough to see both eyebrows distinctly. LEFT sparse softly uneven natural eyebrows with no pencil, rest of face understated unchanged. RIGHT delicate individual dark brown hair-like strokes ONLY filling gaps within natural brow borders, brow front softly lifted by transparent grooming gel, natural shape unchanged. NO change to eye makeup, hair, lips or cheek; no laminated giant brows or changing eyes. Educational small eyebrow difference must be visibly sharp.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6fcdf401-089f-4856-8434-5a13e994e865.png",
+    "file": "natural-brows-yuyuyu.png",
+    "selected": false,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "clustered-features-zeshu",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with light beige skin and naturally close-set facial features, rounded oval face; brown straight hair pinned behind both ears identically. LEFT bare face. RIGHT light everyday makeup: sheer base, soft taupe eye shading confined to outer third and brown lash-root definition (no expanded eyeballs), softly groomed brows, diffused pale pink blush on lateral cheeks rather than crowded nose-adjacent area, muted pink nude lips using original border. Preserve EXACT feature locations; show changed color placement, not moving features.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-8015d582-874d-41a7-94b0-1d50227987e8.png",
+    "file": "clustered-features-zeshu.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "round-cheeks-oook",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front-facing adult woman with warm medium skin and a naturally round fuller face, smooth wide jaw curve; identical dark hair pulled back in both. LEFT no contour, no blush. RIGHT softly blended neutral brown shading just below outer cheekbones with ends stopping outside the inner eye vertical, restrained peach rose blush placed high on outer cheeks, small subtle high point on cheekbones. Keep face width and cheek flesh EXACTLY identical; demonstrate pigment placement not weight loss or structural narrowing. Eyes lips hair unchanged. The round face stays round after.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c7e7b7e5-8183-40b3-b762-66b48c7bc2e1.png",
+    "file": "round-cheeks-oook.png",
+    "selected": false,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "oat-earth-eyes",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Adult woman with light-medium warm beige skin and straight dark hair, facing camera, simple cream shirt. LEFT naturally bare eyes and cheeks. RIGHT matte oat-coffee brown on mobile eyelid, deepest brown only along upper lashes and outer third with a clean gradient, tiny champagne shimmer in center of lid, a narrow residual brown on outer lower lashline and restrained apricot cheek color. Lips hair and exact eyes unchanged. This is an EYE makeup demo, not a full-face makeover. Eye colors must be clearly distinct from plain commuter makeup.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-f3e25d7e-62e5-4f3c-b1c0-bbe666d5dd6e.png",
+    "file": "oat-earth-eyes.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "curtain-waves-yang11",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Adult woman with light beige skin and LONG dark brown chest-length hair, facing camera, grey tee. LEFT flat straight long hair, curtain fringe lying straight against cheeks. RIGHT same length and same color styled into distinct loose waves beginning near ears, clearly outward curved two-sided curtain bangs, gently lifted roots with realistic volume (not new hair density). Face and cosmetics UNCHANGED. Show the whole crown, bangs and shoulders/chest-length waves.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-fa6321d9-c6ca-4d38-9cf8-782e8eb6c3b5.png",
+    "file": "curtain-waves-yang11.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "gradient-lip-manjianghong",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Adult woman with medium warm skin, dark hair tucked behind ears, facing camera in medium close-up so lips are clear. LEFT bare natural brown-rose lips. RIGHT soft berry rose gradient lips: rich color at inner center fading to natural edge, subtle clear gloss ONLY at center. Same exact lip outline, size and closure; NO overlining, enlargement or changing mouth corners. Hair eyes cheeks unchanged. Difference concentrated only on lips, camera/lighting fixed.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-a24319b1-aa0c-436d-8e3c-548c6cdf0ffa.png",
+    "file": "gradient-lip-manjianghong.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "high-pony-nannan",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Hair only. Fictional adult woman with light-medium beige skin and very long straight black hair seen at identical rear three-quarter angle in both panels with crown and full ponytail in frame. LEFT plain loose hair hanging flat down back. RIGHT a HIGH ponytail tied at rear crown, small neat wrapped base, gently released crown surface volume, ponytail falling past shoulders. NO bun, no curly waves, no hair cutting or color change, no makeup change. Same head and face, same neutral beige top, hairstyle change must be unambiguous.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-4ae56959-faab-4e91-b172-ce5c5c4e8855.png",
+    "file": "high-pony-nannan.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "soft-lip-line-shihui",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Adult woman with light warm beige skin, dark tied-back hair, front close-up portrait including eyebrows and chin. LEFT bare pale natural lips. RIGHT clearly defined yet soft peach-brown matte lips: subtle nude-rose pencil following WITHIN original lip outline, slightly deeper definition at original cupid bow and original corners, diffuse apricot matte lipstick fill. NO gloss, no overlining, no mouth volume change, no fake shadows outside lips. Only lips change, other face and hair identical; visual is distinct from berry glossy gradient.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-3f8206bc-3899-44af-b11f-65c847461fbd.png",
+    "file": "soft-lip-line-shihui.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "beginner-whole-fangfang",
+    "prompt": "Use case: photorealistic-natural. Educational tutorial BEFORE/AFTER comparison diptych, landscape 3:2, two equally wide portrait panels separated by a thin white divider. LEFT before and RIGHT after; both show the SAME fictional adult woman age 30, not a real creator or celebrity, EXACTLY same pose, view angle, expression, head size, clothes, neutral studio daylight, background, skin exposure, texture and natural skin color. Only the explicitly described makeup or hairstyle changes. Preserve skull width, jaw flesh, facial landmarks, eye size, eyelid type, nose, lip dimensions, age. NEVER slimming/whitening or beauty filtering. No text, logos, watermarks or captions. Natural photographic pores, tasteful realistic educational appearance. Leave margins above hair crown; no props obstructing face. Front-facing adult woman with medium beige skin, softly square jaw and dark shoulder-length hair pinned behind ears, white crew-neck shirt. LEFT genuinely bare face. RIGHT a fuller but still daily soft pink makeup practice look: thin even base with pores, natural medium grey brown eyebrows, dusty pink-taupe eyeshadow on lid with fine brown upper line and separated natural lashes, muted pink blush clearly on outer cheeks, evenly colored rose-pink satin lips within same exact lip border. Same hair. Face width and eyes unchanged; visibly more structured than bare but not glam.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-e44dae8e-a3c6-4cdb-9e65-977c8a732abc.png",
+    "file": "beginner-whole-fangfang.png",
+    "selected": true,
+    "method": "built-in image_gen",
+    "fictionalAdults": true
+  },
+  {
+    "id": "natural-brows-yuyuyu",
+    "prompt": "Use case: identity-preserve. Edit this educational AI diptych. Keep the ENTIRE LEFT panel pixel-equivalent unchanged. Keep right subject face, jaw, eyes, nose, skin color, lip makeup, hair, background, pose, exposure, exact natural eyebrow boundaries unchanged. Modify ONLY the RIGHT eyebrow pigment and grooming. Make visible individual fine dark-brown hair-like strokes filling sparse areas, slightly raise and separate actual brow-front hairs and gently fuller brow tail WITHIN original outline. This needs a clearly legible natural hair-stream eyebrow difference at thumbnail size, without blocky giant brows, thicker new eyebrow outlines or changed eye makeup. It is the same fictional adult woman not a creator. No text or logos. Preserve diptych layout. LEFT stays unchanged.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-9ddccebc-bdce-4894-9039-ce7efd798bbf.png",
+    "file": "natural-brows-yuyuyu-v2.png",
+    "selected": true,
+    "method": "built-in image_gen edit",
+    "inputPath": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\MUSE-LAB-local\\assets\\tutorial-comparison-expansion\\originals\\natural-brows-yuyuyu.png",
+    "fictionalAdults": true
+  },
+  {
+    "id": "round-cheeks-oook",
+    "prompt": "Use case: identity-preserve. Edit this educational AI diptych. Keep ENTIRE LEFT panel unchanged. Change ONLY the RIGHT cheek cosmetics. Add clearly VISIBLE moderately saturated peach-rose blush on high outer cheekbones, softly blended toward temples (not concentrated next to nose); add a discernible narrow neutral taupe contour shadow just below OUTER cheekbones, not at jaw contour or on inner cheeks. Slight satin highlight on high outer cheekbone. Keep cheeks EXACTLY the same flesh volume, face width, jaw shape, eyes, nose, lip color and volume, hair, pores, skin color, exposure, outfit, neutral lighting and expression. NO face slimming, no whitening, no glam transformation. Natural but readily visible makeup placement difference at thumbnail size. Same fictional adult, not a creator or actual result. No text, keep original 2-panel layout; LEFT untouched.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6d9917e6-2e25-4543-80ff-cdd8d574db7a.png",
+    "file": "round-cheeks-oook-v2.png",
+    "selected": true,
+    "method": "built-in image_gen edit",
+    "inputPath": "C:\\Users\\HJK\\Desktop\\vibe coding作品\\MUSE-LAB-local\\assets\\tutorial-comparison-expansion\\originals\\round-cheeks-oook.png",
+    "fictionalAdults": true
+  }
+]

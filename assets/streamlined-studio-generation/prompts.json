@@ -1,0 +1,19 @@
+{
+  "mode": "built-in image_gen",
+  "createdAt": "2026-10-02",
+  "userPhotosUsed": false,
+  "fictionalAdultsOnly": true,
+  "inputs": "No user or creator photos supplied. Original fictional adults.",
+  "specs": [
+    {
+      "id": "apricot-under-eye-blush",
+      "prompt": "Use case: photorealistic-natural. Asset type: original makeup and hairstyle reference for a local beauty website, portrait 1024x1536. Create ONE fictional adult East Asian woman age 35, moderately full cheeks and softly rounded face, natural light-medium beige skin, brown eyes. Straight-on head and shoulders, relaxed closed lips, plain ivory top, neutral light-gray background and soft neutral daylight. No imitation of any real person. Exact makeup: the focal point is a distinct soft APRICOT PINK blush band on the HIGH CHEEKS immediately below but separate from the lower eyelids, softly blended inward on the cheek surface, stopping before the nose and above the nosewing line. Maintain a clear natural skin gap to eyelids. No blush on nose or temples, no diagonal temple stripe, no red swollen lower lids. Nude matte upper eyelids with only a very thin brown lash-root line and natural separated lashes; original airy dark brown brows; fully pigmented soft peach rose SATIN lips within natural lip edges, no shiny oil. Natural original skin tone and realistic pores. Hairstyle MUST be clearly half-up half-down: upper dark hair loosely secured behind the crown, lower hair hanging to shoulders with soft end bends and two fine face framing strands. No bun, no all-down hairstyle, no ponytail gathering all hair. Makeup colors and hair structure must be visible. No glitter, no faux freckles, no added aegyo-sal, no iris enlargement, no face reshaping, no text, logos, watermark, split view or collage.",
+      "generatedPath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-f250189c-8505-4f0a-9575-1deebe31f138.png"
+    },
+    {
+      "id": "taupe-lower-triangle",
+      "prompt": "Use case: photorealistic-natural. Asset type: original makeup and hairstyle reference for a local beauty website, portrait 1024x1536. Create ONE fictional adult East Asian woman age 32, subtly square jaw with naturally lean cheeks, medium-light neutral beige skin, brown eyes. Straight-on head and shoulders, calm closed lips, simple gray crewneck top, neutral light-gray background and soft neutral daylight. No imitation of any real person. Exact focal makeup: a small SOFT MATTE GRAY BROWN shadow wedge on the SKIN of each LOWER OUTER eye corner, touching only the outermost lower lash root. The narrow wedge follows the real outer corner and softly fades downward a tiny distance; the lower eyelid center and inner half remain bare. This is NOT an upper-eyelid outer V, full under-eye smoky stripe or thick black triangle. Nude matte upper lids with a thin gray-brown upper lash root line, natural separated upper lashes, no upper wing and no eyeshape enlargement. Original airy gray-brown eyebrows. Restrained muted dusty rose blush on high cheeks, no added hollow contour. Fully pigmented muted rose SATIN lips inside original edges, visible fine lip lines. Hairstyle MUST be an airy chin-length dark BOB, slight side part, curved-in ends at the jaw, tiny natural flyaways and slight crown lift. No long hair, bun or half-up. Keep realistic pores, own natural skin tone and normal brown irises. No glitter, white eye socket, fake aegyo-sal, contact lenses, reshaped bone structure, text, logos, watermark, split view or collage.",
+      "generatedPath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-68e05593-1bd0-4322-994f-e98bdbc52144.png"
+    }
+  ]
+}

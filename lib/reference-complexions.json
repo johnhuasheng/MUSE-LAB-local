@@ -1,0 +1,736 @@
+{
+  "clean-skin": {
+    "usable": true,
+    "lightness": 78.00943866458374,
+    "patches": 3,
+    "spread": 12.73
+  },
+  "rosy-clean": {
+    "usable": true,
+    "lightness": 78.93528220728282,
+    "patches": 3,
+    "spread": 9.79
+  },
+  "peach-glow": {
+    "usable": true,
+    "lightness": 79.07928202641001,
+    "patches": 3,
+    "spread": 8.82
+  },
+  "latte-cocoa": {
+    "usable": true,
+    "lightness": 75.43147337210156,
+    "patches": 3,
+    "spread": 8.85
+  },
+  "bronze-terra": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 24.63
+  },
+  "vintage-red": {
+    "usable": true,
+    "lightness": 71.40047095221551,
+    "patches": 3,
+    "spread": 17.26
+  },
+  "cool-smoky": {
+    "usable": true,
+    "lightness": 74.0793734267863,
+    "patches": 3,
+    "spread": 14.66
+  },
+  "lilac-liner": {
+    "usable": true,
+    "lightness": 68.71014213000909,
+    "patches": 3,
+    "spread": 17.11
+  },
+  "soft-korean": {
+    "usable": true,
+    "lightness": 79.51047646813099,
+    "patches": 3,
+    "spread": 14.09
+  },
+  "japanese-apricot": {
+    "usable": true,
+    "lightness": 80.10089605815193,
+    "patches": 3,
+    "spread": 11.3
+  },
+  "milk-tea-rose": {
+    "usable": true,
+    "lightness": 77.63297915060211,
+    "patches": 3,
+    "spread": 8.32
+  },
+  "rose-date": {
+    "usable": true,
+    "lightness": 79.34459709334149,
+    "patches": 3,
+    "spread": 13.12
+  },
+  "doll-lash": {
+    "usable": true,
+    "lightness": 80.99880854803799,
+    "patches": 3,
+    "spread": 7.29
+  },
+  "sunset-peach": {
+    "usable": true,
+    "lightness": 79.89458569232234,
+    "patches": 3,
+    "spread": 16.86
+  },
+  "cat-eye": {
+    "usable": true,
+    "lightness": 74.14604406037913,
+    "patches": 3,
+    "spread": 11.78
+  },
+  "fox-eye": {
+    "usable": true,
+    "lightness": 78.08942895229315,
+    "patches": 3,
+    "spread": 15.71
+  },
+  "french-berry": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 18.63
+  },
+  "burgundy-night": {
+    "usable": true,
+    "lightness": 78.29845761950918,
+    "patches": 3,
+    "spread": 10.5
+  },
+  "champagne-party": {
+    "usable": true,
+    "lightness": 77.24837888161679,
+    "patches": 3,
+    "spread": 10.33
+  },
+  "editorial-blue": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 18.87
+  },
+  "cloud-blur": {
+    "usable": true,
+    "lightness": 77.31131043605339,
+    "patches": 3,
+    "spread": 8.59
+  },
+  "butter-glow": {
+    "usable": true,
+    "lightness": 76.12002322956947,
+    "patches": 3,
+    "spread": 7.52
+  },
+  "toasty-ochre": {
+    "usable": true,
+    "lightness": 74.75450176002803,
+    "patches": 3,
+    "spread": 12.66
+  },
+  "rosy-lip-blur": {
+    "usable": true,
+    "lightness": 78.72017426548241,
+    "patches": 3,
+    "spread": 13.67
+  },
+  "jelly-pink": {
+    "usable": true,
+    "lightness": 77.06412570428157,
+    "patches": 3,
+    "spread": 5.33
+  },
+  "strawberry-freckle": {
+    "usable": true,
+    "lightness": 66.98450473862509,
+    "patches": 3,
+    "spread": 10.34
+  },
+  "peach-blossom": {
+    "usable": true,
+    "lightness": 80.19419312190901,
+    "patches": 3,
+    "spread": 10.71
+  },
+  "rococo-rose": {
+    "usable": true,
+    "lightness": 72.84250096864032,
+    "patches": 3,
+    "spread": 13.8
+  },
+  "heiress-satin": {
+    "usable": true,
+    "lightness": 72.55592630152513,
+    "patches": 3,
+    "spread": 13.02
+  },
+  "douyin-shimmer": {
+    "usable": true,
+    "lightness": 78.08942895229315,
+    "patches": 3,
+    "spread": 8.07
+  },
+  "siren-smudge": {
+    "usable": true,
+    "lightness": 77.21110492805384,
+    "patches": 3,
+    "spread": 12.69
+  },
+  "vamp-plum": {
+    "usable": true,
+    "lightness": 67.46742365742803,
+    "patches": 3,
+    "spread": 13.52
+  },
+  "grunge-kohl": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.3
+  },
+  "cherry-lacquer": {
+    "usable": true,
+    "lightness": 74.77571953458644,
+    "patches": 3,
+    "spread": 13.54
+  },
+  "amber-gold": {
+    "usable": true,
+    "lightness": 62.76397133929929,
+    "patches": 3,
+    "spread": 12.32
+  },
+  "icy-blue": {
+    "usable": true,
+    "lightness": 76.00300581262802,
+    "patches": 3,
+    "spread": 8.42
+  },
+  "pearl-silver": {
+    "usable": true,
+    "lightness": 76.77711091436613,
+    "patches": 3,
+    "spread": 12.28
+  },
+  "jade-green": {
+    "usable": true,
+    "lightness": 69.07984898660612,
+    "patches": 3,
+    "spread": 10.56
+  },
+  "holographic-lilac": {
+    "usable": true,
+    "lightness": 74.88611392454189,
+    "patches": 3,
+    "spread": 8.15
+  },
+  "graphic-cobalt": {
+    "usable": true,
+    "lightness": 68.88867559350417,
+    "patches": 3,
+    "spread": 13.2
+  },
+  "glass-kbeauty": {
+    "usable": true,
+    "lightness": 80.29390234439698,
+    "patches": 3,
+    "spread": 6.78
+  },
+  "espresso-matte": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.57
+  },
+  "olive-latte": {
+    "usable": true,
+    "lightness": 72.67841353751508,
+    "patches": 3,
+    "spread": 13.6
+  },
+  "mushroom-wash": {
+    "usable": true,
+    "lightness": 74.69911074611704,
+    "patches": 3,
+    "spread": 9.65
+  },
+  "anti-blush": {
+    "usable": true,
+    "lightness": 65.96347552998449,
+    "patches": 3,
+    "spread": 10.24
+  },
+  "balmy-taupe": {
+    "usable": true,
+    "lightness": 76.03462614328414,
+    "patches": 3,
+    "spread": 7.47
+  },
+  "grey-office": {
+    "usable": true,
+    "lightness": 54.3147474428274,
+    "patches": 3,
+    "spread": 12.95
+  },
+  "cinnamon-monochrome": {
+    "usable": true,
+    "lightness": 67.89845965082979,
+    "patches": 3,
+    "spread": 14.36
+  },
+  "mocha-liner": {
+    "usable": true,
+    "lightness": 76.93201092053717,
+    "patches": 3,
+    "spread": 11.33
+  },
+  "ginger-carrot": {
+    "usable": true,
+    "lightness": 60.70270169925328,
+    "patches": 3,
+    "spread": 13.73
+  },
+  "bridal-champagne": {
+    "usable": true,
+    "lightness": 69.6805655882418,
+    "patches": 3,
+    "spread": 9.4
+  },
+  "bridal-rose": {
+    "usable": true,
+    "lightness": 79.91607838876773,
+    "patches": 3,
+    "spread": 10.94
+  },
+  "bridal-pearl": {
+    "usable": true,
+    "lightness": 70.11158480827086,
+    "patches": 3,
+    "spread": 5.39
+  },
+  "ballet-rose": {
+    "usable": true,
+    "lightness": 76.79889915762203,
+    "patches": 3,
+    "spread": 14.15
+  },
+  "lavender-milk": {
+    "usable": true,
+    "lightness": 63.11913679434153,
+    "patches": 3,
+    "spread": 15.13
+  },
+  "lychee-jelly": {
+    "usable": true,
+    "lightness": 69.84000959737176,
+    "patches": 3,
+    "spread": 12.56
+  },
+  "cranberry-flush": {
+    "usable": true,
+    "lightness": 71.7593450805986,
+    "patches": 3,
+    "spread": 10.88
+  },
+  "apricot-drape": {
+    "usable": true,
+    "lightness": 62.66682225842291,
+    "patches": 3,
+    "spread": 8.46
+  },
+  "new-chinese-vermilion": {
+    "usable": true,
+    "lightness": 71.54506066464623,
+    "patches": 3,
+    "spread": 9.33
+  },
+  "ink-orchid": {
+    "usable": true,
+    "lightness": 77.72070613745386,
+    "patches": 3,
+    "spread": 13.34
+  },
+  "osmanthus-gold": {
+    "usable": true,
+    "lightness": 69.84105532732193,
+    "patches": 3,
+    "spread": 13.2
+  },
+  "retro-hongkong": {
+    "usable": true,
+    "lightness": 73.41063676191173,
+    "patches": 3,
+    "spread": 9.76
+  },
+  "hollywood-ruby": {
+    "usable": true,
+    "lightness": 55.5983742644505,
+    "patches": 3,
+    "spread": 13.42
+  },
+  "nineties-brown": {
+    "usable": true,
+    "lightness": 68.0792495713555,
+    "patches": 3,
+    "spread": 13.96
+  },
+  "pinup-wing": {
+    "usable": true,
+    "lightness": 73.63797841331068,
+    "patches": 3,
+    "spread": 6.9
+  },
+  "sixties-mod": {
+    "usable": true,
+    "lightness": 50.00358614970051,
+    "patches": 3,
+    "spread": 16.72
+  },
+  "stained-glass-berry": {
+    "usable": true,
+    "lightness": 66.249935615094,
+    "patches": 3,
+    "spread": 10.01
+  },
+  "ghost-lash-red": {
+    "usable": true,
+    "lightness": 74.49094648478052,
+    "patches": 3,
+    "spread": 12.53
+  },
+  "oxblood-velvet": {
+    "usable": true,
+    "lightness": 64.33284720085888,
+    "patches": 3,
+    "spread": 12.15
+  },
+  "soft-smoke-chocolate": {
+    "usable": true,
+    "lightness": 73.73864297277298,
+    "patches": 3,
+    "spread": 11.84
+  },
+  "denim-wash": {
+    "usable": true,
+    "lightness": 55.426934698447,
+    "patches": 3,
+    "spread": 13.92
+  },
+  "blue-lash": {
+    "usable": true,
+    "lightness": 73.08221285868625,
+    "patches": 3,
+    "spread": 16
+  },
+  "icy-inner-corner": {
+    "usable": true,
+    "lightness": 78.53229568005135,
+    "patches": 3,
+    "spread": 9.01
+  },
+  "teal-gradient": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 20.43
+  },
+  "mint-liner": {
+    "usable": true,
+    "lightness": 69.07345300845422,
+    "patches": 3,
+    "spread": 6.03
+  },
+  "coral-pop": {
+    "usable": true,
+    "lightness": 75.07899570468987,
+    "patches": 3,
+    "spread": 12.09
+  },
+  "magenta-halo": {
+    "usable": true,
+    "lightness": 67.49037314508371,
+    "patches": 3,
+    "spread": 8.14
+  },
+  "copper-rose-chrome": {
+    "usable": true,
+    "lightness": 74.78812612107234,
+    "patches": 3,
+    "spread": 15.96
+  },
+  "lemon-yellow": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.58
+  },
+  "pink-graphic": {
+    "usable": true,
+    "lightness": 74.66099620144696,
+    "patches": 3,
+    "spread": 14.33
+  },
+  "matcha-soft": {
+    "usable": true,
+    "lightness": 74.39002340157333,
+    "patches": 3,
+    "spread": 10.34
+  },
+  "silver-thread": {
+    "usable": true,
+    "lightness": 54.68729660326643,
+    "patches": 3,
+    "spread": 8.8
+  },
+  "cherry-halo": {
+    "usable": true,
+    "lightness": 68.63093818272773,
+    "patches": 3,
+    "spread": 8.44
+  },
+  "ivory-double-wing": {
+    "usable": true,
+    "lightness": 65.38525991790026,
+    "patches": 3,
+    "spread": 11.56
+  },
+  "petrol-reverse": {
+    "usable": true,
+    "lightness": 73.6605250286244,
+    "patches": 3,
+    "spread": 7.91
+  },
+  "champagne-half-cut": {
+    "usable": true,
+    "lightness": 56.14983259548161,
+    "patches": 3,
+    "spread": 12.52
+  },
+  "burgundy-lash": {
+    "usable": true,
+    "lightness": 74.1025287142882,
+    "patches": 3,
+    "spread": 9.97
+  },
+  "berry-core-ombre": {
+    "usable": true,
+    "lightness": 68.45005868557121,
+    "patches": 3,
+    "spread": 16.55
+  },
+  "graphite-glaze": {
+    "usable": true,
+    "lightness": 73.24561437390373,
+    "patches": 3,
+    "spread": 16.81
+  },
+  "terracotta-dots": {
+    "usable": true,
+    "lightness": 60.47531295958126,
+    "patches": 3,
+    "spread": 14.19
+  },
+  "cobalt-white-stack": {
+    "usable": true,
+    "lightness": 76.7819596566325,
+    "patches": 3,
+    "spread": 12.68
+  },
+  "rust-lower-lash": {
+    "usable": true,
+    "lightness": 73.2644922268688,
+    "patches": 3,
+    "spread": 12.74
+  },
+  "amber-plum-split": {
+    "usable": true,
+    "lightness": 60.24458864619224,
+    "patches": 3,
+    "spread": 13.32
+  },
+  "cocoa-cherry-gloss": {
+    "usable": true,
+    "lightness": 72.84472335482548,
+    "patches": 3,
+    "spread": 11.91
+  },
+  "plum-root-cinnamon": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 21.64
+  },
+  "caramel-inner-glow": {
+    "usable": true,
+    "lightness": 48.06498989345316,
+    "patches": 3,
+    "spread": 17.69
+  },
+  "periwinkle-satin": {
+    "usable": true,
+    "lightness": 68.27645438383882,
+    "patches": 3,
+    "spread": 14.81
+  },
+  "peach-rose-dual-blush": {
+    "usable": true,
+    "lightness": 57.82288751648086,
+    "patches": 3,
+    "spread": 5.91
+  },
+  "ink-forked-wing": {
+    "usable": true,
+    "lightness": 66.26281407357442,
+    "patches": 3,
+    "spread": 15.31
+  },
+  "silver-rose-lower": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 20.68
+  },
+  "petrol-lower-smudge": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.52
+  },
+  "copper-vermilion-line": {
+    "usable": true,
+    "lightness": 56.187639013393635,
+    "patches": 3,
+    "spread": 16.11
+  },
+  "blackberry-blurred-lip": {
+    "usable": true,
+    "lightness": 63.651864905702155,
+    "patches": 3,
+    "spread": 15.89
+  },
+  "muted-plum-cheeks": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 28.25
+  },
+  "olive-fine-wing": {
+    "usable": true,
+    "lightness": 50.03303979433953,
+    "patches": 3,
+    "spread": 14.95
+  },
+  "cobalt-upper-mascara": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.14
+  },
+  "burgundy-metallic-wing": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.65
+  },
+  "copper-navy-halves": {
+    "usable": false,
+    "lightness": null,
+    "patches": 3,
+    "spread": 19.54
+  },
+  "taupe-horizontal-wing": {
+    "usable": true,
+    "lightness": 76.73865971516342,
+    "patches": 3,
+    "spread": 12.14
+  },
+  "peach-underlash-satin": {
+    "usable": true,
+    "lightness": 76.31832975607452,
+    "patches": 3,
+    "spread": 8.48
+  },
+  "plum-lip-veil": {
+    "usable": true,
+    "lightness": 77.24082359486772,
+    "patches": 3,
+    "spread": 10.6
+  },
+  "ivory-inner-arc": {
+    "usable": true,
+    "lightness": 75.99888483392621,
+    "patches": 3,
+    "spread": 11.76
+  },
+  "tea-puppy-wing": {
+    "usable": true,
+    "lightness": 77.2847351981062,
+    "patches": 3,
+    "spread": 7.46
+  },
+  "mauve-reverse-ombre": {
+    "usable": true,
+    "lightness": 73.14258520523867,
+    "patches": 3,
+    "spread": 12.16
+  },
+  "apricot-under-eye-blush": {
+    "usable": true,
+    "lightness": 77.8,
+    "patches": 3,
+    "spread": 12.5
+  },
+  "beige-lower-ridge": {
+    "usable": true,
+    "lightness": 74.2,
+    "patches": 3,
+    "spread": 7.8
+  },
+  "soft-brown-open-gradient": {
+    "usable": true,
+    "lightness": 70.9,
+    "patches": 3,
+    "spread": 9.7
+  },
+  "brown-lower-lash-sketch": {
+    "usable": true,
+    "lightness": 77.0,
+    "patches": 3,
+    "spread": 13.1
+  },
+  "pink-inner-corner-veil": {
+    "usable": true,
+    "lightness": 73.1,
+    "patches": 3,
+    "spread": 8.5
+  },
+  "taupe-lower-triangle": {
+    "usable": true,
+    "lightness": 77.2,
+    "patches": 3,
+    "spread": 12.6
+  },
+  "grapefruit-fine-spark": {
+    "usable": false,
+    "lightness": null,
+    "patches": 0,
+    "spread": 0,
+    "reason": "新参考待本地有效局部采样验收；不从生图提示词推定照片深浅"
+  },
+  "rose-lower-lip-glow": {
+    "usable": false,
+    "lightness": null,
+    "patches": 0,
+    "spread": 0,
+    "reason": "新参考待本地有效局部采样验收；不从生图提示词推定照片深浅"
+  }
+}

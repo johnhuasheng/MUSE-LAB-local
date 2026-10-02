@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-10-02T14:00:40Z",
+  "covers": [
+    {
+      "id": "daily-baby-lion",
+      "sourceUrl": "https://www.douyin.com/video/7543669294795328802",
+      "requestedUrl": "https://jingxuan.douyin.com/m/video/7543669294795328802",
+      "title": "31岁宝妈开家长会通勤快速妆容 #新手化妆教程 #早八妆容 #快速出门妆 - 抖音",
+      "coverMetadataField": "lark:url:video_cover_image_url",
+      "coverUrl": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/a75c3d1fa9f1f3a9ba818e5847c774f7~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106306000&x-signature=oLgwnNdhn1dTrg5ScJ6nJs1i6IY%3D",
+      "embedMetadataUrl": "https://www.douyin.com/light/7543669294795328802",
+      "scrapeId": "01a0fce5-548b-74ac-8333-7dc35b67a95b",
+      "cacheState": "miss",
+      "cachedAt": null
+    },
+    {
+      "id": "low-bun-xiaochen",
+      "sourceUrl": "https://www.douyin.com/video/7584290438794743094",
+      "requestedUrl": "https://jingxuan.douyin.com/m/video/7584290438794743094",
+      "title": "温柔饱满低丸子头教程，你学会了吗#扎发教程#发饰#简单发型#v型抓夹 - 抖音",
+      "coverMetadataField": "lark:url:video_cover_image_url",
+      "coverUrl": "https://p9-pc-sign.douyinpic.com/tos-cn-v-c9e10a/oYI9RfEgDLDiHiMzBb5i2QfjSiBiABEItBUpSA~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106306000&x-signature=cNkw%2BexZqp3Ksb6IDMi1%2FmqKxEE%3D",
+      "embedMetadataUrl": "https://www.douyin.com/light/7584290438794743094",
+      "scrapeId": "01a0fce5-89d2-7225-aefe-d07a6c276b18",
+      "cacheState": "miss",
+      "cachedAt": null
+    },
+    {
+      "id": "natural-brows-yuyuyu",
+      "sourceUrl": "https://www.douyin.com/video/7498550121552284938",
+      "requestedUrl": "https://jingxuan.douyin.com/m/video/7498550121552284938",
+      "title": "自然毛流感野生眉教程来啦！！！好看好学 #野生眉 #化妆师 #教程分享 #画眉教程 #三资堂眉笔 - 抖音",
+      "coverMetadataField": "lark:url:video_cover_image_url",
+      "coverUrl": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/0b1d3670c014228087446b849dba811f~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106306000&x-signature=X7ez%2F9piM1VKqpZQSSC68ZbNu34%3D",
+      "embedMetadataUrl": "https://www.douyin.com/light/7498550121552284938",
+      "scrapeId": "01a0fce4-de83-7055-9cc3-5378e2a6e18a",
+      "cacheState": "hit",
+      "cachedAt": "2026-10-02T13:07:15.624Z"
+    },
+    {
+      "id": "clustered-features-zeshu",
+      "sourceUrl": "https://www.douyin.com/video/7463407945934474537",
+      "requestedUrl": "https://m.douyin.com/share/video/7463407945934474537",
+      "title": "集中型五官化妆思路：轻妆感 两款实用淡妆 精致版VS日常极速版 \n淡妆不淡颜 化妆就是还原美貌\n #潮妆研究所   #福气满满妆新年  #妈见夸乖乖女妆  #早八通勤妆  #新手化妆教程 - 抖音",
+      "coverMetadataField": "lark:url:video_cover_image_url",
+      "coverUrl": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/849f48ad25e8d3197c25dab7e8e9e73f~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106306000&x-signature=9rggL6eoHWP0Cb8YadLh9tArbUU%3D",
+      "embedMetadataUrl": "https://www.douyin.com/light/7463407945934474537",
+      "scrapeId": "01a0fce9-aeb4-735d-971e-caf759200615",
+      "cacheState": "miss",
+      "cachedAt": null
+    }
+  ],
+  "missing": {
+    "id": "round-cheeks-oook",
+    "reason": "No reliable original-post image metadata obtained. Do not substitute another post or AI reference."
+  },
+  "embedAttempt": {
+    "url": "https://www.douyin.com/light/7498550121552284938",
+    "result": "200 but page says no content/no video; not implemented."
+  },
+  "scope": "Original platform link previews only, not downloaded media or a claim of creator reuse permission."
+}

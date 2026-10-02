@@ -1,0 +1,86 @@
+{
+  "created": "2026-09-30",
+  "tool": "builtin image_gen",
+  "styles": [
+    {
+      "id": "cloud-blur",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-958fb51a-4bf9-4650-b0ce-5aee4374ce5a.png"
+    },
+    {
+      "id": "peach-blossom",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-3bef5139-9f1e-42be-8964-c835e33a65a7.png"
+    },
+    {
+      "id": "butter-glow",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-9709e473-5a57-402e-9623-e5404f93eacc.png"
+    },
+    {
+      "id": "rococo-rose",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-a5114838-5b67-4aac-96c5-8be71e3d73d6.png"
+    },
+    {
+      "id": "heiress-satin",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-aaa18b02-4eb9-43fe-8969-02d816fa93dc.png"
+    },
+    {
+      "id": "toasty-ochre",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-a44086b1-8896-48bf-b7ae-0a6fc7df09bc.png"
+    },
+    {
+      "id": "douyin-shimmer",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-5898319a-a253-4418-8578-45b1c93ee73d.png"
+    },
+    {
+      "id": "siren-smudge",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-e2060b94-306a-4e32-b0c1-8e827e277b4a.png"
+    },
+    {
+      "id": "jelly-pink",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-1388ea02-1e9b-4eb6-9eb1-8cc7a9857685.png"
+    },
+    {
+      "id": "grunge-kohl",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c3db3fbb-bbbd-4b8b-a70f-0bb32dd1cb52.png"
+    },
+    {
+      "id": "vamp-plum",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-7e6e37c2-b14f-4e15-bea1-357e382b648a.png"
+    },
+    {
+      "id": "rosy-lip-blur",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-8df519ad-54dc-4fd7-bf99-08f8b7c1f7b9.png"
+    },
+    {
+      "id": "cherry-lacquer",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c040f836-6ee9-4182-b647-6b67f58b6605.png"
+    },
+    {
+      "id": "strawberry-freckle",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-bbf69115-b577-42d5-b115-ac18fc2d3222.png"
+    },
+    {
+      "id": "amber-gold",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-47a51f46-8777-4fb1-9360-4cf5c563d48f.png"
+    },
+    {
+      "id": "icy-blue",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-7ce7e897-234e-4396-ac51-75dc780cfff4.png"
+    },
+    {
+      "id": "pearl-silver",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c9ec3d1d-bd0a-45e1-8daf-df53eae06a9d.png"
+    },
+    {
+      "id": "jade-green",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6ec16302-a305-4027-be31-e9a560486e7a.png"
+    },
+    {
+      "id": "holographic-lilac",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-f5182eaf-534b-46d0-95d4-22c1af885c5b.png"
+    },
+    {
+      "id": "graphic-cobalt",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-4c6eca86-80c5-4f49-8b99-6a3242db1fda.png"
+    }
+  ]
+}

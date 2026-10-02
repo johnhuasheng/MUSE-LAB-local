@@ -1,0 +1,37 @@
+{
+  "createdAt": "2026-10-01 03:30 UTC",
+  "userPhotosUsed": false,
+  "source": "Built-in image generation; fictional adult reference portraits only. Full PNGs preserved; mechanical WebP conversion.",
+  "styles": [
+    {
+      "id": "graphite-glaze",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult East Asian woman age 34, square face with gently lean natural cheeks, light-medium neutral skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 铁灰湿烟 / GRAPHITE GLAZE.\nEyes: 炭灰在上根部与外眼尾柔烟熏，眼窝上缘灰米哑光柔化；活动眼皮中央有透明眼用光泽形成湿亮反射，仍看得见下面的炭灰，不加银粉或大亮片，不让湿光溢到眉骨与眼下\nBrows: 冷灰棕毛流眉，保持原眉弧与眉间距\nCheeks: 低饱和灰玫腮红沿颧骨上缘短弧柔散，面颊半哑光，不把眼皮湿光扩到整脸\nLips: 冷豆沙柔哑光唇沿原唇缘完整着色，与湿光眼皮形成质地对比，不加透明唇油\nBase: 薄层半哑光底妆，保留原肤色毛孔，T区与眼下克制光泽\nLiner and lashes: 炭灰黑窄根线融入烟熏，棕黑自然睫毛，光泽仅用眼周适用产品，不把唇油当眼用产品\nLocal highlight: 透明湿光限活动眼皮中央，外眼窝仍柔哑光；颧骨只留少量自然缎光\nVisible finish: 炭灰烟熏底色、中央透明湿反射、外缘哑光与豆沙雾唇四种关系可辨\nHair, required visible structure: 侧分低盘发; 清楚侧分；颅顶有轻柔弧度，不刻意夸大；盘发内部松散纹理而非光滑塑料块；耳前短弯曲碎发，五官清楚；主体收束在后颈低发髻，不是长发披肩。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 银色金属替代透明湿光; 整眼干雾烟熏没有湿反射; 全脸汗水油光或改变摄影光; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-fee1c569-203e-47e1-baf0-17ac874a7d36.png"
+    },
+    {
+      "id": "terracotta-dots",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult Black woman age 30, rounded face with naturally full cheeks, medium-deep warm skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 赤陶点线 / TERRACOTTA DOTS.\nEyes: 裸米哑光活动眼皮、深棕细上根线；每只眼下睫毛根外半段紧邻皮肤上画三枚间隔清楚的赤陶砖红哑光小圆点，外点略小，点与点之间保留皮肤，不落进眼球或黏膜，不连成色块或横向红眼袋\nBrows: 自然中性棕毛流眉，保留原眉峰，不画实心粗眉\nCheeks: 低饱和杏玫腮红集中颧骨中内侧向外柔化，鼻梁留白，不额外添加脸颊雀斑\nLips: 肉桂焦糖棕缎光唇沿原唇缘完整填色，底色可辨，光泽不溢出唇缘，不变大红或冷紫唇\nBase: 薄层柔缎底妆，保留原肤色纹理，眼下适度定妆便于点线边界清楚\nLiner and lashes: 棕黑上根线短细，自然上卷睫毛；赤陶三点是平面眼用彩妆颜料，不是立体珠宝或黏膜上的点\nLocal highlight: 眼皮主体哑光米色，仅内角微缎光；点线不加金属闪片\nVisible finish: 每眼三枚分离的赤陶哑光圆点、裸眼皮与肉桂缎唇同时可见\nHair, required visible structure: 高马尾＋颅顶支撑; 头顶向后梳理，保留原发际线；颅顶发根抬起，不扩大头骨；马尾有松散弯曲与清楚发丝；耳前留细短发束，不将眼角向上拉扯；主体收束在后上方高马尾，头发造型必须可辨认。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 水钻珍珠或金属贴片; 把圆点铺满脸颊当雀斑; 画成连续红下眼线或红眼袋; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-9e2efd8d-eaf2-4cc3-bcd6-86958bbaa266.png",
+      "edits": [
+        {
+          "prompt": "Use case: precise-object-edit. Edit ONLY the six terracotta pigment dots near the lower eyelids of this fictional adult makeup reference portrait. Keep exactly three separate flat matte brick-red circular pigment dots per eye, on the outer half of the lower lash-root skin. Move this tiny dotted arc slightly closer to the lower lash roots, remaining on external skin, not eyeball or mucosa. The innermost dot is about 8px diameter, middle about 7px, outermost (nearest the temple) about 5px diameter; outermost MUST be smaller, not larger. Clear gaps of natural skin between dots, never a connected red line, never gemstones. Keep all other features, eyelid colors, natural brows, cheek blush, cinnamon satin lips, skin tone and texture, hair high ponytail, face identity, pose, clothing, background, lighting, framing and image dimensions EXACTLY as in this image. No added freckles or dots elsewhere. Only this precise cosmetic-dot size and position correction.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-b3b41b71-d7ec-4ed3-9543-f2a20c65dcf7.png"
+        },
+        {
+          "prompt": "Use case: precise-object-edit. ONE tiny cosmetic correction only to this fictional adult reference portrait: on each side, make the OUTERMOST brick-red dot (nearest each temple) visibly HALF THE DIAMETER of each of the other two dots. Exactly THREE dots under EACH eye, six total. The pair of dots nearest temples should look clearly tiny, about 4 pixels diameter at this 1024px image width, while the four other dots remain about 10px diameter. Keep the same dot centers and six separated gaps; flat matte cosmetic pigment on external skin, not gems, not freckles across face. Do NOT move or reshape her eyes or any face geometry. Keep all the rest of the woman, eye makeup, lips, brows, cheek blush, skin color and texture, high ponytail hair, pose, clothing, framing, backdrop, lighting and 1024x1536 dimensions exactly unchanged. Only shrink the two outermost dots nearest the temples. No other edits.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-780b6084-4aeb-43fb-afcc-561af0214893.png"
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "fileName": "terracotta-dots-initial.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-b3b41b71-d7ec-4ed3-9543-f2a20c65dcf7.png"
+    },
+    {
+      "fileName": "terracotta-dots-first-correction.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-780b6084-4aeb-43fb-afcc-561af0214893.png"
+    }
+  ]
+}

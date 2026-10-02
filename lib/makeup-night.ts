@@ -1,0 +1,38 @@
+import type { TrendRecipe } from "./makeup-trends.ts";
+
+// Distinct original regional formulas; fictional subjects describe only the
+// reference generation and are never transferred to a user's photo.
+export const NIGHT_RECIPES: TrendRecipe[] = [
+  { id: "petrol-lower-smudge", name: "青黛下根晕染", english: "PETROL LOWER SMUDGE", group: "defined", palette: "cool", intensity: 2,
+    primaryFocus: "eyes", description: "石油蓝绿只晕染下睫根外侧，灰棕上眼皮留白；肉桂哑唇与自然紧卷形成冷暖区分。",
+    occasions: ["date", "camera", "evening"], tags: ["青黛下根", "反向晕染", "肉桂哑唇"],
+    targets: ["青黛石油蓝绿沿本人下睫毛根外侧三分之二窄范围柔晕，两端渐细；上活动眼皮灰棕哑光留白、深棕细根线。蓝绿色可辨，不覆盖上眼皮、下眼袋或内眼角", "深棕自然毛流眉，保留原眉型、眉间距与眉骨", "低饱和肉桂棕缎光沿本人颧骨中外段柔化，原肤色透出，不画全脸古铜底色", "肉桂棕柔哑光沿本人原唇缘完整着色，保留唇纹，不换成梅紫亮唇或纯透明唇油"],
+    hair: "defined-coils", colors: ["#245861", "#9d6552", "#85503c"], placements: ["outerBlend", "softContour"],
+    query: "青黛石油蓝绿 下睫根反向晕染 肉桂哑光唇", international: "petrol blue green reverse lower eyeliner cinnamon soft matte lips full face makeup tutorial",
+    detail: { base: "原肤色柔缎薄底，保留面颈色差、毛孔，不漂浅深肤色", linerLash: "上下睫毛自然分离，下青黛线窄而柔散，外侧略清楚，不进入眼球或黏膜", highlight: "上眼皮柔哑光留白，颧骨自然缎光，不把下线变金属白眼袋", finish: "下青黛、上灰棕留白、肉桂哑唇三个区域清楚区分；根到梢紧卷卷束保留", avoid: ["蓝绿铺满上眼皮", "下眼袋大蓝块", "肤色变浅或数字压暗", "紧卷默认拉直"] }, sources: [],
+    subject: "fictional adult woman age 34, dark rich brown complexion, balanced cheeks, tight dark coil bundles, no celebrity likeness" },
+  { id: "copper-vermilion-line", name: "铜线朱砂唇", english: "COPPER VERMILION LINE", group: "defined", palette: "warm", intensity: 2,
+    primaryFocus: "lips", description: "上睫根一条窄铜线、活动眼皮留白，搭配朱砂橘红柔哑唇与顺滑侧分。铜线不是满眼铜金。",
+    occasions: ["daily", "date", "camera", "evening"], tags: ["窄铜根线", "朱砂橘红唇", "侧分顺滑"],
+    targets: ["金属铜色细线紧贴本人上睫毛根，结束为很短铜色尖尾；上活动眼皮米灰棕哑光留白，下根自然棕。不能改成整片铜金眼影或黑色长翼", "深棕自然毛流眉，眉头疏松，原眉峰与位置保留", "低饱和陶土玫色缎光在本人颧骨上缘以短弧柔化，不加深面颊凹陷", "朱砂橘红柔哑光沿原唇缘完整填色，暖橙红色明确、唇纹保留，不换成酒红莓色、肉桂棕或高亮漆唇"],
+    hair: "sleek-side", colors: ["#b17345", "#a96b63", "#b34e38"], placements: ["softContour", "centerFocus"],
+    query: "窄铜色上根眼线 朱砂橘红柔哑光唇 陶土玫腮红", international: "fine copper upper eyeliner vermilion orange red soft matte lips full face makeup tutorial",
+    detail: { base: "原肤色柔缎底，纹理与面颈深浅保持，不为铜色变古铜全脸", linerLash: "窄铜线沿真实上根、睫毛自然分离，不能以粗黑线盖住铜线", highlight: "铜色反光只在线条，不铺满眼皮、颧骨或鼻梁", finish: "铜色窄根线和朱砂橘红哑唇都可辨；深侧分、单侧露耳、顺滑发中和轻弯发尾清楚", avoid: ["铜金整眼烟熏", "黑翼取代铜线", "酒红替代朱砂橘红", "侧分变扎发或肤色改变"] }, sources: [],
+    subject: "fictional adult woman age 39, naturally deep brown complexion, full natural cheeks, straight dark shoulder-length hair, no celebrity likeness" },
+  { id: "blackberry-blurred-lip", name: "黑莓雾缘唇", english: "BLACKBERRY BLURRED LIP", group: "defined", palette: "cool", intensity: 2,
+    primaryFocus: "lips", description: "深黑莓紫红集中唇心、色缘柔雾渐淡；灰棕裸眼和灰玫横向柔颊衬托唇部，配低盘发。",
+    occasions: ["daily", "work", "date", "camera", "evening"], tags: ["黑莓紫红唇", "柔雾渐层", "低盘发"],
+    targets: ["灰棕哑光活动眼皮留白、灰棕细贴根线与自然分离睫毛，不新增紫色烟熏", "中性棕自然毛流眉，保留本人原眉弧与眉骨", "低饱和灰玫腮红在本人颧骨中段横向柔化，凹陷处不叠深修容，不改面颊体积", "深黑莓紫红柔哑光唇，唇心较浓向原唇缘内柔雾渐淡，色彩仍完整可辨；保留唇纹，不扩唇、不用遮瑕漂白唇边、不换成粉裸唇或漆光"],
+    hair: "low-chignon", colors: ["#83766e", "#a77582", "#71354f"], placements: ["horizontal", "centerFocus", "softContour"],
+    query: "黑莓紫红雾边渐层唇 灰棕裸眼 灰玫横向腮红", international: "blackberry deep plum blurred matte gradient lips full face makeup tutorial",
+    detail: { base: "原肤色柔缎薄底，保留毛孔、细纹与原有标记，不以磨皮代替底妆", linerLash: "细灰棕根线，轻量自然睫毛；眼部留白不抢唇部", highlight: "颧骨自然缎光，不加大片白亮横带，嘴唇仍柔哑光", finish: "深黑莓唇心与柔雾唇缘层次可见、无透明漆光；主体收束成后颈低发髻", avoid: ["深黑莓变淡豆沙", "黑莓紫色铺满眼窝", "遮瑕白唇边", "拼图或头发全披不改"] }, sources: [],
+    subject: "fictional adult woman age 42, light neutral beige complexion, lean cheeks and natural fine lines, no celebrity likeness" },
+  { id: "muted-plum-cheeks", name: "灰梅颊晕", english: "MUTED PLUM CHEEKS", group: "soft", palette: "cool", intensity: 2,
+    primaryFocus: "cheeks", description: "低饱和梅紫灰玫腮红集中中内颧骨，区别于暖杏或草莓粉；可可裸眼、半透玫棕染唇与半扎柔卷。",
+    occasions: ["daily", "date", "camera"], tags: ["灰梅紫腮红", "中内颧骨", "半透玫棕唇"],
+    targets: ["可可棕哑光活动眼皮留白，窄棕贴根线与自然分离睫毛，不加紫色眼影或金属大亮片", "深棕轻毛流眉，保留本人原眉型和位置", "低饱和梅紫灰玫缎光腮红集中本人上颧骨中内段，两侧色相有明确紫灰底，不退回暖桃、珊瑚或普通草莓粉；边缘融肤，不跨鼻梁或太阳穴，不涂紫整脸", "半透玫棕染色沿本人原唇缘均匀着色，原唇纹透出、润缎受控，不变深梅紫哑唇或无色油唇"],
+    hair: "half-up", colors: ["#84674f", "#94617e", "#96605d"], placements: ["centerFocus", "horizontal", "softContour"],
+    query: "灰梅紫腮红 中内颧骨 缎光柔晕 可可裸眼 玫棕染唇", international: "muted plum mauve blush inner middle cheek rose brown sheer stained lips full face makeup tutorial",
+    detail: { base: "原肤色柔缎薄底，紫灰妆色局部叠在本人皮肤上，不漂浅面颈或使用全图紫滤镜", linerLash: "棕色窄贴根线与分离轻睫毛，可可上眼皮留白", highlight: "腮红呈细腻润缎，不能用白高光抹掉梅紫灰底", finish: "梅紫灰玫在颊、可可在眼、半透玫棕在唇，三个区域不混色；上半部收束、下半部柔卷", avoid: ["梅紫颊变粉桃", "紫色眼影替代紫腮红", "全脸紫滤镜", "半扎改全披或全盘发"] }, sources: [],
+    subject: "fictional adult woman age 30, medium warm-brown complexion, balanced cheeks, dark half-up waves, no celebrity likeness" },
+];

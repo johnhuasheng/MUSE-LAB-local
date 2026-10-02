@@ -1,0 +1,38 @@
+import type { TrendRecipe } from "./makeup-trends.ts";
+
+// Aesthetic collection and fictional reference art direction, NOT inferred user
+// ancestry, nationality or skin undertone. All users may select every recipe.
+export const EASTASIA_RECIPES: TrendRecipe[] = [
+  { id: "taupe-horizontal-wing", name: "灰棕平翼", english: "TAUPE HORIZONTAL WING", group: "natural", palette: "neutral", intensity: 2, primaryFocus: "eyes",
+    description: "灰棕窄根线水平短拉，裸眼留白与玫棕缎唇搭配轻支撑长层次；不是上扬猫眼或下垂狗狗线。",
+    occasions: ["daily", "work", "date", "camera"], tags: ["水平短翼", "灰棕细线", "玫棕缎唇", "长层次披发"],
+    targets: ["灰棕哑光细线沿本人上睫根中外段水平短拉，末端渐细但不上挑或下垂；活动眼皮灰米哑光留白，不用黑色大翼遮盖灰棕", "自然灰棕透气毛流眉，原眉峰与眉尾保留", "低饱和杏棕缎光在本人上颧骨小范围柔化，皮肤留白，不连成鼻梁红带", "玫棕缎光沿原唇缘完整着色，原唇纹可见，不扩唇、不加漆光"],
+    hair: "crown-layers", colors: ["#877568", "#b98b7a", "#a87478"], placements: ["outerBlend", "softContour"],
+    query: "灰棕 平直短翼眼线 玫棕缎光唇", international: "taupe straight horizontal short eyeliner rose brown satin lips full face makeup tutorial",
+    detail: { base: "本人原肤色薄缎底，保留皮肤纹理与面颈过渡，不漂白或调成参考肤色", linerLash: "平翼从本人真实外眼角向外短拉，水平而不上扬；上根线窄、自然分离睫毛，下根不加深", highlight: "眼皮灰米哑光，颊唇细腻缎光，不添加白眼头或全脸金属", finish: "水平灰棕短翼、裸眼、杏棕颊与玫棕缎唇分别可辨；中分长层次与轻发根支撑保留", avoid: ["上挑猫眼", "下垂狗狗线", "大黑翼替代灰棕", "长披发变盘发"] }, sources: [],
+    subject: "fictional adult East Asian woman age 33, light warm beige skin, full cheeks, compact rounded face, long black layers" },
+  { id: "peach-underlash-satin", name: "杏桃下根薄晕", english: "PEACH LOWER ROOT SATIN", group: "soft", palette: "warm", intensity: 2, primaryFocus: "eyes",
+    description: "杏桃缎光仅在下睫根中外段形成窄柔边，上眼皮裸米留白；杏玫染唇与半扎披发呼应。",
+    occasions: ["daily", "date", "camera"], tags: ["杏桃下根", "窄边晕染", "杏玫半透唇", "半扎披发"],
+    targets: ["低饱和杏桃缎光只在本人下睫根旁皮肤中外三分之二窄铺，外段渐细；上眼皮裸米哑光和细棕根线，不涂下眼袋或黏膜，不染睫毛", "自然深棕毛流眉，仅补空隙，不改变原眉型", "杏玫缎光在本人上颧骨小区柔化，保留皮肤留白，不加整脸橘色滤镜", "杏玫半透染唇沿原唇缘均匀着色，原唇纹透出，不变不透明粉橘唇或透明油唇"],
+    hair: "half-up", colors: ["#c4937b", "#c18f85", "#bc8184"], placements: ["horizontal", "softContour"],
+    query: "杏桃 下睫根窄边晕染 杏玫染唇", international: "peach lower lash line narrow smudge peach rose stained lips full face makeup tutorial",
+    detail: { base: "本人原肤色柔缎薄底，按需局部遮瑕，保留真实皮肤与原标记", linerLash: "杏桃色在下根旁皮肤而不是下睫毛；上根细棕、睫毛自然分离，不把下根色移到上眼皮", highlight: "下根杏桃局部细腻缎光，不加大片亮片、假卧蚕白带或眼下硬边", finish: "杏桃下根窄晕、裸上眼皮、杏玫颊与半透唇均可辨；上半扎下半披的结构已完成", avoid: ["杏桃满上眼影", "色块扩大成下眼袋", "粉橘不透明唇", "半扎变全扎"] }, sources: [],
+    subject: "fictional adult East Asian woman age 29, light medium beige skin, full cheeks, softly squared jaw, black half-up hair" },
+  { id: "plum-lip-veil", name: "梅紫半透染唇", english: "PLUM LIP VEIL", group: "defined", palette: "cool", intensity: 2, primaryFocus: "lips",
+    description: "梅紫半透薄染沿原唇面均匀铺色，裸眼与克制冷玫颊留白，搭配空气内弯短发；不是黑莓厚雾唇。",
+    occasions: ["daily", "work", "date", "camera", "evening"], tags: ["梅紫染唇", "半透唇纹", "裸眼留白", "内弯短发"],
+    targets: ["米灰哑光裸眼留白，只有窄棕根线与自然分离睫毛，不新增梅紫眼影或浓烟熏", "灰棕透气原眉型毛流，不重画眉骨", "低饱和冷玫缎光沿本人上颧骨克制薄铺，不加深面颊凹陷", "梅紫半透染色均匀覆盖本人真实唇面，原唇纹与边界透出，保留轻自然缎反光；不是不透明深紫厚唇、深唇线或仅红色唇心"],
+    hair: "air-bob", colors: ["#998b81", "#b78994", "#985974"], placements: ["horizontal", "centerFocus", "softContour"],
+    query: "梅紫 半透染唇 裸眼", international: "plum mauve sheer lip stain bare eye full face makeup tutorial",
+    detail: { base: "本人原肤色薄底与按需局部遮瑕，保留面颈色差和细纹，不移植参考底调", linerLash: "上根窄棕线、实际自然睫，梅紫只在唇部，不借到眼部", highlight: "唇色是半透染色和自然缎反光，不叠镜面漆光；眼皮留哑光裸肤", finish: "梅紫半透唇主色清楚而唇纹仍在，冷玫颊克制；下颌至颈部空气短发和轻内弯保留", avoid: ["梅紫满眼烟熏", "扩唇或深色唇线", "漆光替代半透染色", "短发变长卷"] }, sources: [],
+    subject: "fictional adult East Asian woman age 38, medium light olive beige skin, lean cheeks, elongated face, airy dark brown bob" },
+  { id: "ivory-inner-arc", name: "米白内角短弧", english: "IVORY INNER ARC", group: "creative", palette: "neutral", intensity: 2, primaryFocus: "eyes",
+    description: "哑光米白在内角旁皮肤画小短弧，灰米裸眼和玫瑰缎唇留白；侧分露耳直发保持低重心。",
+    occasions: ["date", "camera", "evening"], tags: ["米白内角线", "哑光短弧", "玫瑰缎唇", "侧分露耳"],
+    targets: ["哑光米白只在本人内眼角旁外侧皮肤形成小短弧，沿原角弧定位；上眼皮灰米裸肤与细棕根线，不涂黏膜或泪阜，不变珠光眼头或白色长狐线", "灰棕透气自然眉，眉头毛流清楚，原眉峰保留", "冷灰玫缎光在本人上颧骨小区柔化，保留原皮肤，不做大面积白色高光", "柔玫瑰缎光沿本人原唇缘完整着色，保留唇纹与体积，不变乳白裸唇"],
+    hair: "sleek-side", colors: ["#ded6c7", "#bf929f", "#b77a8b"], placements: ["innerLight", "softContour"],
+    query: "米白 内眼角短弧眼线 玫瑰缎光唇", international: "ivory matte inner corner curved eyeliner rose satin lips full face makeup tutorial",
+    detail: { base: "本人原肤色薄缎底，面颈过渡自然，毛孔与原标记保留，不漂白肤色", linerLash: "内角米白弧在外侧皮肤分短段落线，上根棕与自然睫保留；不拉尖眼头，不描黏膜或泪阜", highlight: "米白为不透明哑光眼线，不是银白珠光提亮；不加大亮片或全脸曝光", finish: "小米白短弧、灰米裸眼、冷玫颊与柔玫缎唇分别可辨；明确侧分、露耳和轻弯长发保留", avoid: ["白色黏膜线", "拉长内眼角", "珠光替代哑光弧", "侧分露耳变高髻"] }, sources: [],
+    subject: "fictional adult East Asian woman age 31, light beige skin, balanced cheeks, gently heart shaped face, sleek black side part" },
+];

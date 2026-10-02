@@ -1,0 +1,60 @@
+{
+  "checkedAt": "2026-10-02T00:02:07.347Z",
+  "method": "Creator webpages + public YouTube descriptions/transcripts read using Firecrawl. No video frames watched, no creator images/video downloaded, no user photos transmitted.",
+  "accepted": [
+    {
+      "scope": "puppyLiner practice",
+      "author": "peachushi",
+      "url": "https://www.youtube.com/watch?v=-q1Zl_UPZYQ",
+      "support": "Transcript discusses down-and-out terminal direction.",
+      "difference": "Black wider shape, lower smoke and waterline/inner highlight are not in tea-brown micro-wing. Borrow direction only."
+    },
+    {
+      "scope": "outerDarkOmbre practice",
+      "author": "Jennifer Chiu",
+      "url": "https://www.youtube.com/watch?v=SE6HI1kUm7w",
+      "support": "Transcript reserves lightest central colour and adds brown outer corners.",
+      "difference": "Brown/nude 3-colour matte versus this mauve/rose 2-colour satin; do not copy eye-product cross-use or lip-colour erasure."
+    },
+    {
+      "scope": "low-pony practice",
+      "author": "Alex Gaboury",
+      "url": "https://www.youtube.com/watch?v=Trk3YSNX7C8",
+      "sourcePage": "https://www.alexgaboury.com/hair/easy-ponytail-hair-tutorial-2/",
+      "support": "Transcript describes low gathering and fastening, includes three variations.",
+      "difference": "Twist/knot/flip details and additional volume are not exact relaxed low ponytail. Sponsor product not required."
+    },
+    {
+      "scope": "soft-waves practice",
+      "author": "Alex Gaboury",
+      "url": "https://www.youtube.com/watch?v=vYVuJuKg5OQ",
+      "sourcePage": "https://www.alexgaboury.com/hair/how-to-beach-waves-with-a-flat-iron-hair-tutorial/",
+      "support": "Creator text and transcript describe alternating bend direction creating S waves.",
+      "difference": "Denser beach texture versus loose wide waves; don't prescribe author's heat settings/seconds or claim universal hair suitability."
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.youtube.com/watch?v=1fO7Ec3Um3k",
+      "reason": "Reverse Ombre title ambiguous; description says dark centre/light outside, opposite this target. Not listed as matching."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xnJGecTfd2s",
+      "reason": "Transcript explicitly chooses dark centre instead of conventional dark outside/light centre. Opposite direction."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4AWUlXwnYug",
+      "reason": "Transcript describes red top / orange bottom / pink fill, not target two-tone dark-outer gradient."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=f4xIIw881Bs",
+      "reason": "Music-dominant transcript doesn't establish pigment region/direction. Title alone insufficient."
+    },
+    {
+      "url": "https://www.alexgaboury.com/hair/easy-valentines-day-hair-tutorial/",
+      "reason": "Final structures are half-up and bun; not the selected down S-wave hairstyle."
+    }
+  ],
+  "wholeLookMatchesConfirmed": 0,
+  "warning": "These four are local technique learning links, never claimed exact whole-look video matches or verified visual content. Live platform retrieval can be unavailable."
+}

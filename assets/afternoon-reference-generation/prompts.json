@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "mode": "built-in imagegen",
+  "userPhotosUsed": false,
+  "createdAt": "2026-10-01",
+  "styles": [
+    {
+      "id": "cobalt-white-stack",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult East Asian woman age 31, diamond face with softly lean natural cheeks, medium neutral skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 蓝白叠翼 / COBALT WHITE STACK.\nEyes: 活动眼皮裸米哑光留白，钴蓝实色窄线贴上睫毛根外半段形成短翼；象牙白更细的线紧贴蓝线上缘，两色接边但不混色，蓝在下白在上，每眼两层短翼同时可见；不画成浮空眼窝线或整片蓝眼影\nBrows: 冷灰棕轻毛流眉，保持原眉峰和眉间距，不漂白眉毛\nCheeks: 低饱和灰玫腮红沿颧骨中外段短弧柔化，眼线为主重点，不用蓝色腮红\nLips: 中性玫裸柔哑光唇完整填色，沿原唇缘保留唇峰，不涂成白唇或漆亮唇\nBase: 薄层半哑光均匀底妆，保留原肤色毛孔，眼尾适度定妆便于两层边界清楚\nLiner and lashes: 先窄钴蓝贴根线，再沿上缘画更细象牙白线；每层干透再叠，黑棕自然睫毛不遮住白线，禁用粗长翼移动眼角\nLocal highlight: 眼皮不加蓝银珠光，内角透明微光，颧骨极少缎光，不改变环境色温\nVisible finish: 蓝下白上两层相接、短翼与裸眼皮留白都可辨；玫裸唇保持哑光\nHair, required visible structure: 利落侧分别耳; 清楚侧分，与原贴头皮中分区别明确；顶部为有控制的轻弧度；发中以顺直为主，发尾轻弯，真实发丝而非整片色块；一侧别耳，另一侧沿颧骨留薄发束；披发顺向后肩，不改变肩部与衣服。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 两色混成浅蓝单线; 白线浮到眼窝远离蓝线; 蓝色铺满眼皮或复制模特眼形; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-df0ff9c1-52ea-46a9-a1f9-416e8c475221.png"
+    },
+    {
+      "id": "rust-lower-lash",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult South Asian woman age 32, rounded face with naturally full cheeks, medium warm brown skin, clearly visible natural individual lower eyelashes, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 赭红下睫 / RUST LOWER LASH.\nEyes: 裸米哑光活动眼皮，棕黑短上根线与自然上睫；赭红砖红仅刷本人下睫毛，逐根分开、外半段稍清楚，皮肤与黏膜保持原色，不在下眼皮铺红影，不把上睫毛也染红\nBrows: 暖中性棕疏松毛流眉，原眉头透明感与眉峰保留\nCheeks: 低饱和杏玫乳霜腮红在颧骨中段短弧薄叠，鼻梁与下眼睑留白，不把赭红睫毛色扩成红眼袋\nLips: 砖茶红半透染唇保留原唇纹，唇心底色可辨、边缘柔化但不扩唇，不涂成深色全覆盖哑光唇\nBase: 柔缎薄底保留肤色纹理，眼下轻定妆防转印，不用厚遮瑕消除真实眼周结构\nLiner and lashes: 上睫棕黑、下睫赭红，每根下睫可分辨；使用眼周适用有色睫毛膏，不用唇膏染睫或虚构加长下睫\nLocal highlight: 眼皮主体哑光米色，内角透明缎光；面颊少量自然润光，红色只在睫毛而非眼下皮肤\nVisible finish: 上棕黑与下赭红清楚分区，真实下睫数量和长度保留，砖茶唇呈半透染色而非漆亮全覆盖\nHair, required visible structure: 八字脸周层次; 中分，两侧发束向外分开；颅顶轻蓬松；发尾有柔和外翻弯曲；两侧较长八字发束从眉尾外侧延伸，不能盖眼睛或伪造发际线；后方发量自然披肩，不改头部比例。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 上睫也变赭红; 红色涂在眼下皮肤成为眼袋; 添加不真实的长密下睫或红色黏膜; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-e86dbbf2-4431-4692-82e6-85573eb422b9.png"
+    }
+  ]
+}

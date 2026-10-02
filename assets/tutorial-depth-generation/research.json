@@ -1,0 +1,16 @@
+{
+  "checkedDateBeijing": "2026-10-02",
+  "method": "Firecrawl search and fresh scrape of public creator pages; no video playback, no copied media or full transcript stored",
+  "accepted": [
+    { "url": "https://www.youtube.com/watch?v=fyEQn2tbKYk", "author": "Mallory Osses", "evidenceLevel": "public description and transcript read", "supports": "burgundy metallic upper eyeliner positioning and overlay", "doesNotSupport": "whole makeup, hairstyle, personal suitability, original mixing ratio safety" },
+    { "url": "https://www.youtube.com/watch?v=v9bdWSckVmY", "author": "Zabrena", "evidenceLevel": "public description and transcript read", "supports": "deposit a small amount at outer lid and use clean brush to soften edge", "doesNotSupport": "copper inner/navy outer colors or whole makeup or coils" },
+    { "url": "https://www.youtube.com/watch?v=e6npgQ9iKrQ", "author": "Alex Gaboury", "sourcePage": "https://www.alexgaboury.com/hair/low-bun-hairstyle/", "evidenceLevel": "creator article steps and public transcript read", "supports": "low pony base, winding bun and pins", "doesNotSupport": "textured side part identical finish, face shape match, universal 60-second timing, mandatory straightening" },
+    { "url": "https://www.youtube.com/watch?v=I-Z59JVF2jw", "author": "Being Melody", "evidenceLevel": "public description and transcript read", "supports": "sectioning, finger coiling and dry-before-separating", "doesNotSupport": "shoulder length of reference, straight hair feasibility, face shape match" }
+  ],
+  "rejectedAsExactMatch": [
+    { "url": "https://www.youtube.com/watch?v=oG5MtBJUMr0", "author": "Casey Holmes", "reason": "transcript describes copper upper lid and cobalt lower line/lashes, NOT inner copper outer navy on the same upper lid" },
+    { "url": "https://www.alexgaboury.com/hair/french-rope-braided-up-do/", "reason": "rope braid structure not specified by current low-chignon reference; not used to fill results" },
+    { "query": "blue mascara upper tutorial", "reason": "search surfaced product promotions and upper/lower demonstrations, no precise upper-only verified tutorial added" }
+  ],
+  "writtenSteps": "independently authored MUSE LAB technique templates plus exact selected recipe and same personal placement; not creator translations or full transcript reproductions"
+}

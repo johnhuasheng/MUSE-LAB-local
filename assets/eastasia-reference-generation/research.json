@@ -1,0 +1,101 @@
+{
+  "checkedAt": "2026-10-01 22:50:29 UTC",
+  "userPhotosSent": false,
+  "videoFramesWatched": false,
+  "sourceMediaCopied": false,
+  "method": "Firecrawl public primary creator pages/descriptions and accessible transcripts; scoped link attribution. Independent local authored steps, no transcript copies.",
+  "sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=dcRtcaeT5JU",
+      "author": "Lisa Eldridge",
+      "read": [
+        "public description",
+        "lip-stain transcript section"
+      ],
+      "supports": "thin application/pressing and soft edge for stained lips",
+      "notSupports": "exact new plum or peach-rose colour, whole recipe, hairstyle or personal fit; exclude overlining and eyelid lip-gloss use"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=4PNRGaD_NhQ",
+      "author": "Smitha Deepak",
+      "read": [
+        "public description",
+        "transcript"
+      ],
+      "supports": "fine flat brush short-segment placement",
+      "notSupports": "ivory matte curved line: source black pointed line; exclude waterline, shaving, lengthening corner"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2hcmPBKaJmA",
+      "author": "Nina Ubhi",
+      "read": [
+        "public description",
+        "lower-lash transcript section"
+      ],
+      "supports": "small brush light lower-root edge work",
+      "notSupports": "new lower-only exact formula: original also upper peach, upward liner, stronger lashes; restricted to peach-underlash-satin practice"
+    },
+    {
+      "url": "https://www.alexgaboury.com/hair/half-up-hairstyle/",
+      "video": "https://www.youtube.com/watch?v=11Bexq29cNg",
+      "author": "Alex Gaboury",
+      "read": [
+        "creator six written steps",
+        "video description",
+        "transcript"
+      ],
+      "supports": "upper section gathered, sides pinned, lower section down",
+      "notSupports": "exact reference volume/curls; creator sponsorship/extensions not required; no face-specific fit"
+    },
+    {
+      "url": "https://insideoutstyleblog.com/2009/03/how-to-blow-dry-a-bob-in-3-minutes.html",
+      "video": "https://www.youtube.com/watch?v=TXSNkjjTzdE",
+      "author": "Imogen Lamport",
+      "read": [
+        "creator page",
+        "video description",
+        "transcript"
+      ],
+      "supports": "existing bob blow dry and smoothing",
+      "notSupports": "inward airy-bob haircut, uniform heat or time, permanent length change, all texture suitability"
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.youtube.com/watch?v=5pCuEVZrVWw",
+      "read": "description and transcript",
+      "reason": "Upward trajectory and tightline do not match horizontal grey-brown wing. Not added to corresponding exact candidates."
+    },
+    {
+      "url": "http://madokeki.blogspot.com/2014/10/6-k-pop-inspired-korean-style-eyeliners.html",
+      "read": "only navigation retrieved",
+      "reason": "No usable full tutorial body; excerpt alone insufficient."
+    },
+    {
+      "url": "https://www.alexgaboury.com/hair/60-second-half-up-half-down-hair-tutorial/",
+      "read": "transport error",
+      "reason": "Use a different fully readable creator half-up page; did not claim this one was read."
+    }
+  ],
+  "localVisualInspection": {
+    "sourcePNGDimensions": [
+      1024,
+      1536
+    ],
+    "uniqueAdultReferences": 4,
+    "notes": [
+      "Grey-brown short horizontal wing and long layers",
+      "Peach narrow lower-root stripe and upper gathered/lower loose hair",
+      "Translucent plum lip with skin texture, short bob",
+      "Matte ivory small external inner-corner arc, long side part"
+    ],
+    "noCorrectFaceLabelsAssigned": true
+  },
+  "retrievalAudit": {
+    "before": "qa/live-retrieval-before-hair-fix.json",
+    "after": "qa/live-retrieval-results.json",
+    "issue": "Side part alone admitted short hairstyles. Add independent structural evidence for crown layers/air bob/half-up/side tucked hair.",
+    "afterLiveStatus": "All scopes unavailable on final public Bilibili call; HTTP 200 is not content or retrieval success.",
+    "framesWatched": false
+  }
+}

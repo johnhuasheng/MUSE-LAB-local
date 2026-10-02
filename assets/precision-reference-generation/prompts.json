@@ -1,0 +1,27 @@
+{
+  "createdAt": "2026-10-01",
+  "userPhotosUsed": false,
+  "fictionalAdultsOnly": true,
+  "mode": "built-in image_gen, original fictional adult portraits",
+  "generationFailures": [
+    {
+      "id": "cobalt-upper-mascara",
+      "error": "connection failed: error sending request",
+      "resolution": "retried built-in tool, no paid API fallback"
+    }
+  ],
+  "styles": [
+    {
+      "id": "olive-fine-wing",
+      "prompt": "Use case: photorealistic-natural. Asset type: original makeup and hairstyle reference photograph for MUSE LAB. Generate ONE fictional adult woman, not any celebrity or real person, single continuous portrait, no collage, no comparison panels. Composition: frontal head and upper torso, all hair top visible, face fills 65 percent of image width, eyes open and calm closed-mouth expression, 85mm portrait photograph, 1024x1536 portrait. Soft even neutral daylight, plain warm-grey studio background, no coloured lights, preserve natural complexion and real pores, do not lighten dark skin or globally darken the picture. Clean simple ivory crew neck top. No text, watermarks, logos, earrings or accessories. Makeup region boundaries must be photographically visible, not a generic brown beauty portrait. Subject: fictional adult woman age 38, naturally dark rich chocolate brown complexion, full natural cheeks, dark straight shoulder-length hair. EYES: olive-khaki green SATIN very thin line precisely along upper lash roots, short olive pointed outer wing; upper lids otherwise bare matte cocoa brown and lower lashes natural brown. Green colour is local eyeliner ONLY, not full green eyeshadow, not a black wing, not gold shimmer. Natural separated black lashes. BROWS: deep brown natural hair strokes. CHEEKS: warm apricot-brown satin blush in a small soft arc along upper cheekbones, not orange all-face bronze. LIPS: apricot tea-brown complete satin pigment with subtle reflection, not nude pink gloss or red. HAIR: distinctly AIRY CHIN-LENGTH BOB, hair ends between jaw and neck with light inward bends, light side part, airy root curve, fine layers beside jaw, eyes and brows clear. Short bob unmistakable, not long hair or bun. Must show all exact features in one finished reference portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-c3941453-8390-4082-b7be-242ad3bbf958.png",
+      "inspection": "Accepted: distinct regional formula, correct bob/low-pony, single portrait; visual inspection is not measurement accuracy or identity preservation evaluation."
+    },
+    {
+      "id": "cobalt-upper-mascara",
+      "prompt": "Use case: photorealistic-natural. Asset type: original makeup and hairstyle reference photograph for MUSE LAB. Generate ONE fictional adult woman, not any celebrity or real person, single continuous portrait, no collage, no comparison panels. Composition: frontal head and upper torso, all hair top visible, face fills 65 percent of image width, eyes open and calm closed-mouth expression, 85mm portrait photograph, 1024x1536 portrait. Soft even neutral daylight, plain warm-grey studio background, no coloured lights, preserve natural complexion and real pores, do not lighten dark skin or globally darken the picture. Clean simple ivory crew neck top. No text, watermarks, logos, earrings or accessories. Makeup region boundaries must be photographically visible, not a generic brown beauty portrait. Subject: fictional adult woman age 32, natural medium neutral brown complexion, balanced cheeks, dark brown hair. EYES: bare taupe matte lids, thin brown root line. Upper lashes visibly COLOUR-PIGMENTED COBALT BLUE MASCARA FROM ROOTS TO TIPS, individually separated existing-length lashes, outer upper lashes especially clear; lower lashes natural brown. Cobalt pigment must be visible as coloured lash hairs, NO blue eyeshadow, NO blue eyeliner, NO blue lower lashes, NO added dramatic false lashes. BROWS: natural deep brown hair texture. CHEEKS: muted cool rose-pink soft blush horizontally across middle cheekbones, preserve natural skin. LIPS: muted rose-beige SOFT MATTE complete pigment, lip lines visible, not glossy lacquer. HAIR: relaxed LOW PONYTAIL at back of neck clearly visible over one shoulder, soft slight curve and hair texture, a few fine face-framing tendrils, modest root lift, not high pony or all hair loose. One completed makeup-hair portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-b4485f35-7d26-423d-a789-59a0d408e7a8.png",
+      "inspection": "Accepted: distinct regional formula, correct bob/low-pony, single portrait; visual inspection is not measurement accuracy or identity preservation evaluation."
+    }
+  ]
+}

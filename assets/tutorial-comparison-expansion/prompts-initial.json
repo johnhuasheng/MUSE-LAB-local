@@ -1,0 +1,47 @@
+[
+  {
+    "id": "daily-baby-lion",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with light-medium warm beige skin, dark shoulder-length straight hair, soft oval face. LEFT genuinely bare natural face, no eyeliner, no blush, natural lip. RIGHT realistic light commuter makeup: thin even base not masking pores; taupe narrow eyeshadow and dark brown lash-root line; naturally brushed brown brows, restrained peach-rose blush on cheeks, visibly muted rose velvet lips with original outline. Same hair in both. Clear but moderate difference, not glam.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-b7b56c60-6a8f-4f16-b11e-5310796dad21.png",
+    "method": "built-in image_gen",
+    "fictionalAdults": true,
+    "creatorLikenessInput": false,
+    "userPhotoInput": false
+  },
+  {
+    "id": "low-bun-xiaochen",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Hair styling comparison only. Adult woman with medium beige skin and dark brown straight shoulder-blade length hair, viewed at exactly the same rear three-quarter angle in BOTH panels, face partially visible and unchanged. LEFT hair is a simple tight low ponytail lying flat against back of head, not a bun. RIGHT a clearly visible rounded LOW bun at the nape, looped and wrapped hair, neat tucked ends, lightly released surface strands and rounded back-of-head volume. Bun must be fully in frame. Same skin and makeup, no glamour cosmetics added.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-2bf2268c-4368-42d3-bef6-eab8e0a71615.png",
+    "method": "built-in image_gen",
+    "fictionalAdults": true,
+    "creatorLikenessInput": false,
+    "userPhotoInput": false
+  },
+  {
+    "id": "natural-brows-yuyuyu",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with medium-light beige skin, natural brown eyes and dark hair tucked behind ears. Close enough to see both eyebrows distinctly. LEFT sparse softly uneven natural eyebrows with no pencil, rest of face understated unchanged. RIGHT delicate individual dark brown hair-like strokes ONLY filling gaps within natural brow borders, brow front softly lifted by transparent grooming gel, natural shape unchanged. NO change to eye makeup, hair, lips or cheek; no laminated giant brows or changing eyes. Educational small eyebrow difference must be visibly sharp.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6fcdf401-089f-4856-8434-5a13e994e865.png",
+    "method": "built-in image_gen",
+    "fictionalAdults": true,
+    "creatorLikenessInput": false,
+    "userPhotoInput": false
+  },
+  {
+    "id": "clustered-features-zeshu",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front facing adult woman with light beige skin and naturally close-set facial features, rounded oval face; brown straight hair pinned behind both ears identically. LEFT bare face. RIGHT light everyday makeup: sheer base, soft taupe eye shading confined to outer third and brown lash-root definition (no expanded eyeballs), softly groomed brows, diffused pale pink blush on lateral cheeks rather than crowded nose-adjacent area, muted pink nude lips using original border. Preserve EXACT feature locations; show changed color placement, not moving features.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-8015d582-874d-41a7-94b0-1d50227987e8.png",
+    "method": "built-in image_gen",
+    "fictionalAdults": true,
+    "creatorLikenessInput": false,
+    "userPhotoInput": false
+  },
+  {
+    "id": "round-cheeks-oook",
+    "prompt": "Use case: photorealistic-natural. Asset type: an educational BEFORE/AFTER diptych for a makeup tutorial card, landscape 3:2. Two equal vertical panels, with a thin neutral divider. LEFT before, RIGHT after. The EXACT SAME fictional adult woman age 28 appears in both panels at the identical angle, head scale, expression, clothing, soft neutral daylight and light grey background. Natural skin pores and texture. Lock skull, face width, jaw, eye size, spacing, nose, lip volume, skin tone and exposure. Only change the specified makeup or hairstyle. No beauty filter, no skin whitening, no face slimming, no new person. Not a celebrity or creator likeness. NO letters, captions, logos, numbers or watermarks; labels will be added in webpage UI. Keep full hair crown and face visible with margins; real photographic detail. Front-facing adult woman with warm medium skin and a naturally round fuller face, smooth wide jaw curve; identical dark hair pulled back in both. LEFT no contour, no blush. RIGHT softly blended neutral brown shading just below outer cheekbones with ends stopping outside the inner eye vertical, restrained peach rose blush placed high on outer cheeks, small subtle high point on cheekbones. Keep face width and cheek flesh EXACTLY identical; demonstrate pigment placement not weight loss or structural narrowing. Eyes lips hair unchanged. The round face stays round after.",
+    "sourcePath": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-c7e7b7e5-8183-40b3-b762-66b48c7bc2e1.png",
+    "method": "built-in image_gen",
+    "fictionalAdults": true,
+    "creatorLikenessInput": false,
+    "userPhotoInput": false
+  }
+]

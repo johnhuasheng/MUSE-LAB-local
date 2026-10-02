@@ -1,0 +1,53 @@
+{
+  "checkedAt": "2026-10-02 14:53:09 UTC",
+  "acceptedNewComparisons": 0,
+  "currentSideBySide": "natural-brows-yuyuyu",
+  "sideBySideEvidence": "User supplied screenshot visibly shows two side-by-side portraits. Original post has no confirmed before/after direction; do not label left/right before/after.",
+  "candidates": [
+    {
+      "id": "7569909794149280485",
+      "url": "https://www.douyin.com/video/7569909794149280485",
+      "title": "5min跟练！新手万能贵气感淡妆🥂水光老钱风～ #妆教 #新手化妆教程 #妆前妆后 #贵气感妆容 #日常化妆教程 - 抖音",
+      "authorDescription": "5min跟练！新手万能贵气感淡妆🥂水光老钱风～ #妆教 #新手化妆教程 #妆前妆后 #贵气感妆容 #日常化妆教程 - 小胖橘超可爱于20251107发布在抖音，已经收获了8622.8K个喜欢，来抖音，记录美好生活！",
+      "shareCover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/4fff1afc68b1aaa276d0f41ce2999076~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106309600&x-signature=zQ72DOXNV1V2pOmc3G6npt7mDk0%3D",
+      "scrapeId": "01a0fd07-769f-76ab-b429-0ebc855abcba",
+      "observed": "single",
+      "admitted": false,
+      "reason": "Original public share cover visually shows one completed makeup portrait, not a before/after comparison. Inspected in memory, no media file saved."
+    },
+    {
+      "id": "7675622313315923057",
+      "url": "https://www.douyin.com/video/7675622313315923057",
+      "title": "#妆发前后对比 #普通女生化妆 #美妆教程 #眼妆分享 #分享妆容 - 抖音",
+      "authorDescription": "#妆发前后对比 #普通女生化妆 #美妆教程 #眼妆分享 #分享妆容 - 小汪来撸妆于20260819发布在抖音，已经收获了14.6K个喜欢，来抖音，记录美好生活！",
+      "shareCover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/806e9fac002e2072c78a9dea953d770f~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106309600&x-signature=9PoYSFKnMFNDzZCDaZwZNJpxf5c%3D",
+      "scrapeId": "01a0fd12-da1d-705e-87ee-c06c51b00209",
+      "observed": "single",
+      "admitted": false,
+      "reason": "Original public share cover visually shows one completed makeup portrait, not a before/after comparison. Inspected in memory, no media file saved."
+    },
+    {
+      "id": "7684621107937512436",
+      "url": "https://www.douyin.com/video/7684621107937512436",
+      "title": "#创作者中心 #创作灵感 #新手化妆教程 #顶级变美进化论 #化妆前后对比 能让新手看清细节和手法的超详细妆教来啦！赶紧码住跟练啦！ - 抖音",
+      "authorDescription": "#创作者中心 #创作灵感 #新手化妆教程 #顶级变美进化论 #化妆前后对比 能让新手看清细节和手法的超详细妆教来啦！赶紧码住跟练啦！ - 小娇爱化妆（养成系5000🎁）于20260912发布在抖音，已经收获了27.6K个喜欢，来抖音，记录美好生活！",
+      "shareCover": "https://p3-pc-sign.douyinpic.com/image-cut-tos-priv/7cda41dc425ab58dc8593a12067b73c4~tplv-dy-resize-origshort-autoq-75:330.jpeg?biz_tag=pcweb_cover&from=327834062&lk3s=138a59ce&s=PackSourceEnum_AWEME_DETAIL&sc=cover&se=false&x-expires=2106309600&x-signature=GBIWwZS0w59zHpWKwIcbp7B5tp0%3D",
+      "scrapeId": "01a0fd13-0ea4-74e8-b471-7135591dff7f",
+      "observed": "single",
+      "admitted": false,
+      "reason": "Original public share cover visually shows one completed makeup portrait, not a before/after comparison. Inspected in memory, no media file saved."
+    }
+  ],
+  "restrictedSources": [
+    "7498303030585756928",
+    "7641165565835526385",
+    "7668170146935149154",
+    "7680050466529180402",
+    "7686198682538798307",
+    "7297534738468736295",
+    "7646370912476433509"
+  ],
+  "restriction": "Source returned loading/error/no reliable cover. This does not prove a post was deleted. Do not use recommended-video covers.",
+  "interaction": "One read-only cover interaction timed out without a session ID; not used as visual evidence.",
+  "scope": "No login, message, video download, AI generation or user-photo transmission. No claim of viewed full video or new before/after assets."
+}

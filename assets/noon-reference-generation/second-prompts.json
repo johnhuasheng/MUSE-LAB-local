@@ -1,0 +1,77 @@
+{
+  "createdAt": "2026-10-01 02:34:20 UTC",
+  "userPhotosUsed": false,
+  "source": "Built-in image generation; fictional adult reference portraits only. Complete originals preserved; mechanical WebP conversion.",
+  "styles": [
+    {
+      "id": "petrol-reverse",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult East Asian woman age 31, diamond-shaped face with gently lean natural cheeks, light-medium neutral skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 墨蓝下晕 / PETROL REVERSE.\nEyes: 上眼皮仅米灰哑光留白，上根线窄灰棕；墨蓝色晕染在下睫毛根中外半段，外端短收束，不向下刷成眼袋，不铺满上眼皮\nBrows: 冷灰棕细毛流眉，保持原眉弧与眉间距\nCheeks: 低饱和灰玫腮红沿颧骨上缘短弧柔散，不抢下眼线重点\nLips: 灰玫豆沙缎光唇有明确底色，沿原唇缘填色，不涂深蓝或漂白裸唇\nBase: 原肤色薄层半哑光，眼下按需遮瑕而不抹平纹理\nLiner and lashes: 蓝色仅在下根线中外段可见，上睫毛自然扇开，不用上方粗黑翼替代\nLocal highlight: 眼内角透明微光，上眼皮不加金属蓝或大亮片\nVisible finish: 上方留白与下方短墨蓝柔晕对比清楚，仍是本人原眼形\nHair, required visible structure: 利落侧分别耳; 清楚侧分，与原贴头皮中分区别明确；顶部为有控制的轻弧度；发中以顺直为主，发尾轻弯，真实发丝而非整片色块；一侧别耳，另一侧沿颧骨留薄发束；披发顺向后肩，不改变肩部与衣服。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 全眼蓝烟熏; 蓝眼袋或蓝黑眼圈; 把外眼角拉长; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-9666ed9e-7d15-4909-beae-82477466f5ad.png",
+      "edits": [
+        {
+          "prompt": "Edit only the hairstyle of this fictional adult portrait, keeping the SAME woman, entire face, cheek volume, navy-blue LOWER eyeliner, bare upper eyelids, brows, lip makeup, skin color and texture, pose, neutral clothing, framing, background and lighting exactly unchanged. Replace the loose long waves with this precise required hairstyle: a sleek tidy side part, natural dark brown-black hair close to the crown and temple without extra height, smooth mostly straight lengths with just a gentle bend at the very ends, one side tucked neatly behind the ear. Keep original long hair length and natural fine hair strands. No large S-waves, no voluminous curls, no fringe crossing eyes, no new accessories, no change to head size, skull, hairline, identity or face geometry. Main acceptance: visibly sleek, mostly straight side-parted hair, not soft-wave styling. Output one complete realistic portrait, no text/collage.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-d70b689f-700d-4f75-983e-206ec21efb7d.png"
+        }
+      ]
+    },
+    {
+      "id": "champagne-half-cut",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult Black woman age 34, pear-shaped face with naturally full cheeks, deep brown warm skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 香槟半截 / CHAMPAGNE HALF CUT.\nEyes: 暖米棕哑光在眼窝上缘、可可棕在外眼尾；内侧至中央香槟金缎光眼皮形成清楚半截断弧边，外侧三分之一仍柔晕，不能全眼均匀铺金\nBrows: 中性棕原形毛流眉，眉峰不抬高\nCheeks: 柔和玫棕腮红沿颧骨中外段斜上收束，边界充分柔化\nLips: 玫棕缎光唇完整填色，饱和度低于眼窝对比，不做漆光大红唇\nBase: 薄层柔缎底妆，保留原肤色与真实毛孔\nLiner and lashes: 棕黑窄根线与短外翼，睫毛不能遮住内半截断弧边\nLocal highlight: 香槟反光只在内半活动眼皮，眼窝仍哑光，背景光线不变\nVisible finish: 内半截断、外半柔晕、上方哑光眼窝三个区域有层次\nHair, required visible structure: 侧分低盘发; 清楚侧分；颅顶有轻柔弧度，不刻意夸大；盘发内部松散纹理而非光滑塑料块；耳前短弯曲碎发，五官清楚；主体收束在后颈低发髻，不是长发披肩。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 全眼金色珠光; 凭空加高眼窝骨相; 粗黑线遮住半截断; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-297350b8-25fe-449e-a454-371bd0e5be07.png",
+      "edits": [
+        {
+          "prompt": "Edit only the eye makeup of this fictional adult reference portrait. Keep the exact same woman, face shape, natural full cheeks, skin tone, skin texture, eyebrows, lips, hairstyle, pose, clothing, lighting, backdrop, framing, resolution and everything else unchanged. Make a clear, expertly executed CHAMPAGNE HALF CUT CREASE, not ordinary blended gold eyeshadow: matte warm beige-brown above the lid crease, matte cocoa-brown outer third, and satin champagne gold precisely filling the inner half of the mobile lid through the center, with a visibly clean curved upper cut-crease boundary separating champagne from the matte brown crease. The cut boundary ends at the center-to-outer transition, leaving the outer third softly blended cocoa brown. Natural original eyelid anatomy; do not lift the eye socket or enlarge the eyes. Thin brown-black lash-root liner and lashes must not obscure this arc. Champagne shimmer on the inner-half lid only, not uniform all-over metallic eyelids. Main acceptance criterion: the champagne inner half, sharply defined curved boundary, matte crease and softly brown outer third must be visibly distinct at portrait viewing size. Photorealistic applied cosmetics, not painted diagram lines. No text, labels, collage, extra objects or branding.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-636be227-8e18-4196-840c-2a4c67763008.png"
+        }
+      ]
+    },
+    {
+      "id": "burgundy-lash",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult Southeast Asian woman age 29, softly square face with balanced natural cheeks, medium warm-neutral skin, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 莓棕睫羽 / BURGUNDY LASH.\nEyes: 裸米哑光眼皮保持留白，灰棕窄根线；上睫毛从根到尖有可见酒红莓棕睫毛膏，下睫少量呼应，不刷红色大眼影或满眼烟熏\nBrows: 中性灰棕毛流眉，保留原眉头疏密\nCheeks: 低饱和玫粉腮红在颧骨中内侧横向淡晕，不能大面积红颊盖过彩色睫毛\nLips: 玫粉缎光唇沿原唇缘均匀着色，不用深酒红唇改成晚宴双重点\nBase: 原肤色薄层柔雾，保留皮肤纹理与眼下自然明暗\nLiner and lashes: 彩色重点是酒红莓棕睫毛，根尖均可辨，不加厚黑假睫毛覆盖\nLocal highlight: 眼内角小范围透明提亮，不加红金珠光到眼皮\nVisible finish: 裸眼皮、酒红睫羽与玫粉缎唇分区清楚，颜色来自睫毛膏不是瞳色\nHair, required visible structure: 轻盈下颌短发; 自然轻侧分；顶部圆弧由头发蓬松形成，不扩大头骨；短发末端有空气感内弯，不是贴脸厚重直线；下颌附近两侧留细层次，眼眉无遮挡；头发长度明确到下颌与颈部之间，呈短发而非原长直发。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 酒红烟熏代替睫毛膏; 瞳孔变酒红; 黑色厚睫毛盖掉颜色; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-18642d9e-d70b-4b40-bd2b-f6b799670b73.png",
+      "edits": [
+        {
+          "prompt": "Edit only the LIP FINISH of this fictional adult reference portrait. Preserve exactly the same woman, face, natural cheeks, bare beige eye makeup, visibly burgundy-red mascara, eyebrows, air bob haircut, skin tone, pores, clothing, pose, background, framing and lighting. Keep the original muted rose-pink lip color and exact original lip size and shape. Remove the conspicuous wet glossy lip-oil highlights on the lower lip and replace with smooth satin lipstick, a soft subtle diffuse sheen and visible natural lip texture. This is satin lipstick, not transparent gloss, jelly, lacquer or mirror-shiny lips. Keep visible rose-pink pigment across the lips. No matte chalkiness, no deep wine-red lipstick. No other changes, no text, labels or collage.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-fdb4cddb-52f1-4bad-89ce-f1608b76f5c2.png"
+        }
+      ]
+    },
+    {
+      "id": "berry-core-ombre",
+      "prompt": "Use case: photorealistic-natural. Asset type: original MUSE LAB makeup and hairstyle reference portrait. Create ONE vertical 1024x1536 photorealistic head-and-shoulders studio portrait of fictional adult European woman age 36, heart-shaped face with gently lean natural cheeks, light neutral skin with natural freckles, no celebrity likeness. Front-facing, both eyes open, calm expression, entire hair structure visible, plain warm-grey backdrop and soft neutral frontal light, real pores and hair strands. This is a fictional adult, not a user-photo edit, not a celebrity.\nExact makeup recipe: 莓心双调 / BERRY CORE OMBRE.\nEyes: 浅米灰哑光薄铺活动眼皮，灰棕细根线和自然睫毛，眼部不加莓红烟熏或大亮片\nBrows: 冷中性棕毛流眉，原眉弧与眉头保持\nCheeks: 低饱和粉豆沙腮红在颧骨中内侧小范围集中，向外柔化，唇部仍是主重点\nLips: 唇外缘冷豆沙完整薄填色，唇心莓红向外渐淡融合，中央与外围两色可辨；微缎无漆光，不用单一均匀粉色或黑棕唇线替代\nBase: 薄层柔缎底妆，肤色不提白，不磨平唇周皮肤\nLiner and lashes: 灰棕窄根线在原眼尾结束，自然棕黑睫毛不抢唇部\nLocal highlight: 颧骨透明小面积缎光，唇中央仅微缎反射，不叠镜面唇油\nVisible finish: 冷豆沙外缘与莓红唇心均有颜色，渐层柔和但两区仍可见\nHair, required visible structure: 半扎发＋柔卷; 自然中分或轻侧分；上半部发根有蓬松支撑；下半部披发为柔和 S 卷；两侧细层次不遮眼眉；上半部明确收束到脑后，下半部自然披肩，不是全部原直发。Dark natural hair, no accessories covering face. Neutral simple top. Each named color and technique must actually be visible at thumbnail size, while retaining real skin texture and plausible application. Do not change natural skin color to match makeup. Avoid: 单一均匀粉唇; 九零黑棕唇线; 缩小嘴唇或只加透明唇油; no text, no watermark, no collage, no split view, no makeup packaging, no jewellery covering face. Output one complete finished portrait.",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-0e762973-05a2-489f-ab3c-0165a6a9bac4.png",
+      "edits": [
+        {
+          "prompt": "Edit only the lip makeup of this fictional adult reference portrait. Preserve exactly the same woman, original lip shape and size, face shape, natural lean cheeks, freckles, skin tone, skin texture, eye and brow makeup, half-up hairstyle, pose, clothing, lighting, backdrop and framing. Replace the current near-uniform rosy lipstick with a visibly TWO-TONE BERRY-CENTER OMBRE LIP: the outer lip area and original lip edge are fully filled in a cool muted dusty-rose mauve, while the central inner third of both upper and lower lips has clearly visible deeper saturated raspberry berry red pigment, gently feathering outward into the dusty rose. Both colors must remain discernible at portrait viewing size with a soft gradient, not harsh stripes or a black-brown lip liner. Remove glossy lip-oil shine; use an understated micro-satin lipstick finish with visible natural lip texture, no mirror gloss or wet sparkle. Do not narrow lips, exaggerate pout, bleach outer lips or add tint to surrounding skin. Main acceptance criterion: deeper raspberry-red center and cool dusty-rose outer band are distinct on BOTH lips while still photorealistic. No text, labels, collage or extra objects.",
+          "referencedImagePath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-70d135aa-0582-4ae0-9bce-21f39718fc9f.png"
+        }
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "id": "champagne-half-cut",
+      "fileName": "champagne-half-cut-initial.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-636be227-8e18-4196-840c-2a4c67763008.png",
+      "reason": "Initial half-cut boundary insufficiently defined; edit eyes only."
+    },
+    {
+      "id": "berry-core-ombre",
+      "fileName": "berry-core-ombre-initial.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-70d135aa-0582-4ae0-9bce-21f39718fc9f.png",
+      "reason": "Initial two-tone centre and outer lip insufficiently distinct; edit lips only."
+    },
+    {
+      "id": "petrol-reverse",
+      "fileName": "petrol-reverse-initial.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-d70b689f-700d-4f75-983e-206ec21efb7d.png",
+      "reason": "Side-parted initial was too wavy; edit hair only."
+    },
+    {
+      "id": "burgundy-lash",
+      "fileName": "burgundy-lash-initial.png",
+      "generatedPath": "C:/Users/HJK/.codex/generated_images/01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9/exec-fdb4cddb-52f1-4bad-89ce-f1608b76f5c2.png",
+      "reason": "Initial lip finish too glossy; edit lip sheen only."
+    }
+  ]
+}

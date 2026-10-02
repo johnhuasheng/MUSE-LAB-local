@@ -1,0 +1,64 @@
+{
+  "styles": [
+    {
+      "id": "soft-korean",
+      "name": "韩系柔雾",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-cf7e710c-626a-48a6-8112-44b3aa251a86.png"
+    },
+    {
+      "id": "japanese-apricot",
+      "name": "日系杏茶",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-0fa3204c-dfdb-4912-bbe3-55b324ef6ad7.png"
+    },
+    {
+      "id": "milk-tea-rose",
+      "name": "奶茶豆沙",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-59981483-8a61-4411-bb24-28da9dec90dc.png"
+    },
+    {
+      "id": "rose-date",
+      "name": "玫瑰约会",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-6d282dd0-3989-4f8a-a05b-2da510acc31f.png"
+    },
+    {
+      "id": "doll-lash",
+      "name": "甜系簇睫",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-3d52974e-240d-4bdc-b96e-eefb952573bc.png"
+    },
+    {
+      "id": "sunset-peach",
+      "name": "落日珊瑚",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-ac26b265-f7a3-460c-a774-43e6c6d8d737.png"
+    },
+    {
+      "id": "cat-eye",
+      "name": "猫系上扬",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-3fd59e1c-2f1d-4f86-aa00-76a4e097e8c8.png"
+    },
+    {
+      "id": "fox-eye",
+      "name": "棕调利落",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-44a8bd83-7bc6-487c-a5a2-16e58256126c.png"
+    },
+    {
+      "id": "french-berry",
+      "name": "法式莓果",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-014afdfc-ee62-4cc6-a881-e379d8e9b1a7.png"
+    },
+    {
+      "id": "burgundy-night",
+      "name": "酒红晚宴",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-ab5fbda9-f68f-42d1-8557-230e14f2dec2.png"
+    },
+    {
+      "id": "champagne-party",
+      "name": "香槟微闪",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-17faa795-6cb0-4a29-8094-f149a3640c9b.png"
+    },
+    {
+      "id": "editorial-blue",
+      "name": "蓝灰创意",
+      "source": "C:\\Users\\HJK\\.codex\\generated_images\\01a0eaec-4dd0-7631-ad82-8ec2cc4bcfc9\\exec-d14fe4b6-22b4-4532-9021-d5d642cddaef.png"
+    }
+  ]
+}
