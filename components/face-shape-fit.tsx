@@ -6,7 +6,7 @@ import { MAKEUP_STYLES } from "@/lib/makeup-catalog";
 import { FACE_FULLNESS_PROFILES, combineFaceFit, faceFullnessProfile, type FaceFullnessChoice, type FaceFullnessId } from "@/lib/face-fullness-fit";
 import { eyeSpacingEvidence, featurePlacementNotes } from "@/lib/face-geometry";
 
-export function FaceShapeFit({ metrics, choice, fullness, geometryReliable = true, onChoose, onUseReference, onFullnessChoose, onUseFullnessReference }: {
+export function FaceShapeFit({ metrics, choice, fullness, geometryReliable = true, onChoose, onUseReference, onFullnessChoose, onUseFullnessReference, onViewRecommendations }: {
   metrics: FaceMetrics;
   choice: FaceShapeChoice;
   fullness: FaceFullnessChoice;
@@ -15,6 +15,7 @@ export function FaceShapeFit({ metrics, choice, fullness, geometryReliable = tru
   onUseReference: (id: FaceShapeId) => void;
   onFullnessChoose: (choice: FaceFullnessChoice) => void;
   onUseFullnessReference: (id: FaceFullnessId) => void;
+  onViewRecommendations?: () => void;
 }) {
   const suggestion = geometryReliable ? suggestFaceShape(metrics) : { primary: null, alternatives: [], nearby: [], boundary: false, note: "照片角度或细节受限，暂停自动轮廓候选；可以补拍正脸或自行确认轮廓。" };
   const current = choice === "auto" && !geometryReliable ? null : resolveFaceShape(metrics, choice);
@@ -54,7 +55,7 @@ export function FaceShapeFit({ metrics, choice, fullness, geometryReliable = tru
       <div><span>当前布局</span><h4>{profile.label}</h4><p>{profile.shape?.outline || "尚未确定骨相轮廓，只按手动选择的面颊状态比较布局"}。这不是让本人改变脸型的要求。</p></div>
       <dl><div><dt>腮红摆放</dt><dd>{profile.blush}</dd></div><div><dt>脸周修饰</dt><dd>{profile.contour}</dd></div><div><dt>发型结构</dt><dd>{profile.hair}</dd></div></dl>
     </div>}
-    <a className="outline-next-step" href="#recommendations">查看按本次照片与偏好筛出的妆容方案 ↓</a>
+    <a className="outline-next-step" href="#recommendations" onClick={event => { if (onViewRecommendations) { event.preventDefault(); onViewRecommendations(); } }}>查看按本次照片与偏好筛出的妆容方案 ↓</a>
     <details className="face-fullness-examples"><summary>查看偏饱满、适中、偏清瘦的原创妆容示例</summary>
       <p>三张均绘制奶茶豆沙妆，帮助比较面颊布局，不是同一个人的胖瘦前后对比。使用示例只选择面颊状态与对应妆容，不覆盖你已经选择的脸型；生成本人效果时不能复制模特的脸型或面颊体积。</p>
       <div className="face-fullness-reference-grid">{FACE_FULLNESS_PROFILES.map((item) => <article key={item.id} data-face-fullness={item.id} className={fullness === item.id ? "is-selected" : ""}>

@@ -22,6 +22,9 @@ import { additionalMatchEvidence, styleEmphasis, type MatchContext } from "./mak
 import { makeupPlacementFit, type PlacementFit } from "./makeup-placement-fit.ts";
 import { eyeSpacingEvidence } from "./face-geometry.ts";
 import { personalHairFit } from "./hair-placement-fit.ts";
+import { EASTASIA_REFERENCE_VARIANTS } from './eastasia-reference-variants.ts';
+import { getMakeupVisualTargets } from './makeup-visual-targets.ts';
+import { STYLE_HAIR_PRESETS } from './look-details.ts';
 
 export type Occasion = "daily" | "work" | "date" | "camera" | "evening";
 export type MakeupIntensity = "light" | "balanced" | "bold";
@@ -68,6 +71,7 @@ export type MakeupStyle = {
   visualTargets?: [string, string, string, string];
   hairPreset?: string;
   primaryFocus?: "eyes" | "lips" | "cheeks";
+  referenceBaseId?: string;
   detail?: MakeupDetail;
   sources?: TrendSourceId[];
   collection?: "expanded" | "explore" | "noon" | "afternoon" | "global" | "evening" | "night" | "precision" | "tutorial" | "eastasia";
@@ -279,6 +283,15 @@ MAKEUP_STYLES.push(...EASTASIA_STUDIO_RECIPES.map((options) => ({ ...recipe(opti
 MAKEUP_STYLES.push(...EASTASIA_DETAIL_RECIPES.map((options) => ({ ...recipe(options), collection: "eastasia" as const })));
 MAKEUP_STYLES.push(...EASTASIA_ACCENT_RECIPES.map((options) => ({ ...recipe(options), collection: "eastasia" as const })));
 MAKEUP_STYLES.push(...EASTASIA_FINISH_RECIPES.map((options) => ({ ...recipe(options), collection: "eastasia" as const })));
+MAKEUP_STYLES.push(...EASTASIA_REFERENCE_VARIANTS.map(variant => {
+  const base = MAKEUP_STYLES.find(style => style.id === variant.baseId)!;
+  return { ...base, id: variant.id, name: variant.name, image: `/references/${variant.id}.webp`,
+    collection: 'eastasia' as const, referenceBaseId: base.id,
+    hairPreset: base.hairPreset || STYLE_HAIR_PRESETS[base.id],
+    visualTargets: getMakeupVisualTargets(base).map(item => item.target) as [string, string, string, string],
+    tags: [...base.tags, '东亚妆发参考'], steps: [...base.steps], advancedSteps: [...base.advancedSteps],
+  };
+}));
 
 const intensityValue: Record<MakeupIntensity, number> = { light: 1, balanced: 2, bold: 3 };
 

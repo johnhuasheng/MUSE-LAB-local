@@ -4,7 +4,7 @@
 /node_modules
 /.venv-ai/
 /local-ai-models/
-# User-requested merged archive; keep recoverable legacy files out of source control.
+# Inactive archive metadata; large legacy binaries were removed on 2026-10-09.
 /备份/
 /.pnp
 .pnp.*

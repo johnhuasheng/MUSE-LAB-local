@@ -18,13 +18,17 @@ export function personalEyeTechniqueFit(style: { id?: string }, metrics: FaceMet
   let ruleBonus = 0;
   if (area === "upper-detail") {
     const rootLine = ["liner", "horizontalLiner", "puppyLiner", "metallicLiner", "forked", "stacked"].includes(technique || "");
+    // A short, fine root line and a multi-line/cut-crease recipe do not need
+    // the same visible workspace. This is authored technique scope, never a
+    // diagnosis of an eyelid type from a face/photo.
+    const fineRootLine = ["horizontalLiner", "puppyLiner", "metallicLiner"].includes(technique || "");
     if (technique === "puppyLiner") notes.push("红茶棕微垂仅在本人真实外眼角后的短末端，按本人眼宽缩放，先试眼宽约5%的短尾再睁眼核对；这不是固定毫米数，不下移真实眼角，不改平翼、上挑线或实心下垂三角。");
     if (technique === "horizontalLiner") notes.push("本款灰棕短翼沿本人外眼角向外水平短拉，只缩放线宽与长度，不改成上扬猫眼、下垂狗狗线或靠提拉眼角获得方向。");
     notes.push(rootLine ? "沿本人实际上睫根定位，先用短细线；睁眼核对线条与裸肤间隙，不按参考人物毫米数照搬，不抬高眼角或移动褶皱。"
       : technique === "halfCut" ? "半截断按本人活动眼皮前半段与外半段分界安排，保留内侧亮色和外侧深色分区；不把截断边界当成新的双眼皮，不移动褶皱或凭空加深眼窝。"
         : "本款眼窝弧线或几何折线按本人睁眼可见范围保留原有形状与负空间，不一律压到睫毛根变成普通眼线，不移动褶皱或抬高眼角。");
-    if (context.eyelid === "limited") { ruleBonus = -1.5; notes.push(rootLine ? "你确认眼皮露出较少：缩窄线宽、缩短外翼，保留本款颜色与负空间；不靠粗线盖满活动眼皮。" : "你确认眼皮露出较少：收窄本款分区或线宽，睁眼核对截断边界及负空间仍可见；不移动原褶皱、不把颜色盖满整片活动眼皮。"); }
-    if (context.eyelid === "open") { ruleBonus = .8; notes.push("你确认露出较多：可检查本款分区和线间留白，但不因此加粗、拉长或替换本款形状。"); }
+    if (context.eyelid === "limited") { ruleBonus = fineRootLine ? .4 : technique === "liner" ? -.4 : -1.5; notes.push(fineRootLine ? "你确认眼皮露出较少：本款短细根线占用的可见眼皮较少，可先比较这种小范围画法；仍须睁眼检查线尾与褶皱，不保证线条不会被遮挡，不因此加粗。" : rootLine ? "你确认眼皮露出较少：缩窄线宽、缩短外翼，保留本款颜色与负空间；不靠粗线盖满活动眼皮。" : "你确认眼皮露出较少：收窄本款分区或线宽，睁眼核对截断边界及负空间仍可见；不移动原褶皱、不把颜色盖满整片活动眼皮。"); }
+    if (context.eyelid === "open") { ruleBonus = fineRootLine ? 0 : .8; notes.push("你确认露出较多：可检查本款分区和线间留白，但不因此加粗、拉长或替换本款形状。"); }
   } else if (area === "upper-surface") {
     notes.push("本款眼影按本人活动眼皮分区，内外段与中央质地区分；不复制参考眼窝深度，不用改眼睛大小获得更大画布。");
     if (technique === "sideSplit") notes.push("本款内铜外藏蓝均在本人活动上眼皮，只接中间窄缝；空间少时缩小两区，不改成上铜下蓝、不删其中一色。");
@@ -53,6 +57,18 @@ export function personalEyeTechniqueFit(style: { id?: string }, metrics: FaceMet
     if (context.eyelid === "limited") ruleBonus = .8;
   }
   if (context.geometryReliable !== false && Number.isFinite(metrics.eyeSpan) && metrics.eyeSpan > .12 && metrics.eyeSpan < .185 && area === "upper-detail") notes.push("本次眼部横向占比较小，精细线条按本人眼宽缩放；这只改变摆放边界，不扩大眼裂或改动本款色相。");
+  // Use only the eye-width-normalised measurement. The old eyeGap / faceWidth
+  // proxy is not enough to score a tightly bounded inner-corner recipe.
+  const gap = metrics.eyeGapToEyeWidth;
+  if (context.geometryReliable !== false && Number.isFinite(gap) && gap! >= .2 && gap! <= 3) {
+    if (gap! < .8 && area === "inner") {
+      ruleBonus -= .6;
+      notes.push("本次眼间距相对本人眼宽较紧：本款内角色块或短弧需要缩小边界，保留两眼内侧自然皮肤；因此增加少量施工提醒，不代表这款不适合，不靠挪动眼角或改眼距获得空间。");
+    } else if (gap! > 1.2 && ["forked", "stacked", "horizontalLiner"].includes(technique || "")) {
+      ruleBonus -= .6;
+      notes.push("本次眼间距相对本人眼宽较宽：本款外翼的长度先收短再核对，分叉或平直的原方向仍保留；因此增加少量施工提醒，不自动添加内眼角提亮，也不把两眼改近。");
+    }
+  }
   if (area === "unknown") notes.push("没有明确区域技法时不自动给眼皮空间加分；按原配方核对本人位置，不由妆容名称猜测范围。");
   return { area, label: labels[area], source, notes, ruleBonus };
 }

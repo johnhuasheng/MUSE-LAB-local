@@ -74,7 +74,8 @@ test("全目录独立原创参考，配方图片与目标按同一个风格ID绑
   assert.equal(new Set(MAKEUP_STYLES.map((style) => style.image)).size, MAKEUP_STYLES.length);
   const recipes = MAKEUP_STYLES.filter((style) => style.visualTargets);
   assert.equal(recipes.length, MAKEUP_STYLES.length - 8);
-  assert.equal(new Set(recipes.map((style) => style.visualTargets[0])).size, recipes.length);
+  const independentRecipes = recipes.filter(style => !style.referenceBaseId);
+  assert.equal(new Set(independentRecipes.map((style) => style.visualTargets[0])).size, independentRecipes.length);
   for (const group of STYLE_GROUPS) assert.ok(MAKEUP_STYLES.some((style) => styleGroup(style) === group.id));
   for (const style of recipes) { assert.equal(style.image, `/references/${style.id}.webp`); assert.equal(style.visualTargets.length, 4); assert.ok(style.hairPreset); assert.ok(style.searchTerm); assert.ok(style.internationalQuery); }
 });

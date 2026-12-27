@@ -86,25 +86,52 @@ export function matchPlacementNotes(context: MatchContext, eyeFit?: EyeTechnique
   return notes;
 }
 
-// Keep the strongest rule candidate; diversify nearby candidates by actual
-// style family, without injecting unrelated low-scoring creative makeup.
+// Compare recipes, not the reference person's identity. Re-coloured versions
+// have some visual variety, but should not crowd out a nearby candidate with a
+// genuinely different eye/lip technique or hair construction.
+function recipeDistance(left: MakeupStyle, right: MakeupStyle) {
+  const a = makeupTutorialTargets(left.id), b = makeupTutorialTargets(right.id);
+  if (!a || !b) return Number(left.group !== right.group) * 2 + Number(left.palette !== right.palette) + Number(left.hairPreset !== right.hairPreset);
+  return Number(a.eyeTechniqueId !== b.eyeTechniqueId) * 3
+    + Number(a.lipFinishId !== b.lipFinishId) * 2
+    + Number(left.hairPreset !== right.hairPreset)
+    + Number(left.primaryFocus !== right.primaryFocus) * .5
+    + Number(left.palette !== right.palette) * .4
+    + Number(a.eyeColor.query !== b.eyeColor.query) * .2
+    + Number(a.lipColor.query !== b.lipColor.query) * .2;
+}
+
+// Keep the first comparable candidate; diversify only nearby rule candidates.
+// Input may already be re-ordered by reference photo depth, so a low score in
+// the middle must NOT end the search. Same-recipe portrait variants never fill
+// the shortlist; users can still choose every portrait in the full gallery.
 export function diverseRecommendations<T extends MakeupStyle & { ruleScore: number }>(ranked: T[], count = 3): T[] {
   if (!ranked.length || count <= 0) return [];
   const chosen: T[] = [ranked[0]];
   if (count <= 1) return chosen;
   const family = (style: T) => {
     const target = makeupTutorialTargets(style.id);
-    return target ? `${target.eyeColor.query}:${target.eyeTechniqueId}:${target.lipColor.query}:${target.lipFinishId}`
+    return target ? `${target.eyeColor.query}:${target.eyeTechniqueId}:${target.lipColor.query}:${target.lipFinishId}:${target.secondaryEyeColor?.query || ''}:${target.secondaryLipColor?.query || ''}:${style.primaryFocus || ''}`
       : `${style.group || (styleEmphasis(style).lipFocus ? "lip" : "eye")}:${style.palette}:${style.intensity}`;
   };
-  for (const style of ranked.slice(1)) {
-    if (style.ruleScore < ranked[0].ruleScore - 3) break;
-    if (chosen.every((item) => family(item) !== family(style))) chosen.push(style);
-    if (chosen.length >= count) return chosen;
+  let pool = ranked.slice(1).filter(style => style.ruleScore >= ranked[0].ruleScore - 3);
+  while (chosen.length < Math.min(count, 3) && pool.length) {
+    pool = pool.filter(style => chosen.every(item => item.id !== style.id && family(item) !== family(style)));
+    if (!pool.length) break;
+    let candidate = pool[0];
+    const difference = (style: T) => Math.min(...chosen.map(item => recipeDistance(item, style)));
+    for (const style of pool.slice(1)) {
+      // Stable tie-breaking retains the upstream preference/complexion order.
+      if (difference(style) > difference(candidate)) candidate = style;
+    }
+    chosen.push(candidate);
   }
-  for (const style of ranked) {
-    if (!chosen.some((item) => item.id === style.id)) chosen.push(style);
+  // Expanding the list is an explicit request for more eligible references.
+  // Keep the first shortlist fixed, then show remaining exact versions in the
+  // upstream order instead of concealing them with the three-card dedup rule.
+  if (count > 3) for (const style of ranked) {
     if (chosen.length >= count) break;
+    if (!chosen.some(item => item.id === style.id)) chosen.push(style);
   }
   return chosen;
 }

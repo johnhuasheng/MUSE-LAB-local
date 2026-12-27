@@ -27,6 +27,8 @@ import {
 
 import { Button } from "@/components/ui/button";
 import { ChatGPTMakeupStudio } from "@/components/chatgpt-makeup-studio";
+import { usePhotoSource } from '@/hooks/use-photo-source';
+import { useReturnedLook } from '@/hooks/use-returned-look';
 import { RecommendationCards } from "@/components/recommendation-cards";
 import { TutorialPractice } from "@/components/tutorial-practice";
 import { CreatorLibrary } from '@/components/creator-library';
@@ -57,6 +59,7 @@ import {
   STYLE_GROUPS,
   rankMakeupStyles,
   type RankedMakeupStyle,
+  type MakeupStyle,
   type StylePreferences,
   type StyleGroup,
   type CatalogCollection,
@@ -334,7 +337,18 @@ function drawStylePreview(
   context.restore();
 }
 
-export function BeautyLab() {
+type BeautyLabProps = {
+  presentation?: 'classic' | 'guided';
+  isActive?: boolean;
+  requestedStyle?: { id: string; requestId: number } | null;
+  onBrowse?: () => void;
+  onTutorials?: (style?: MakeupStyle) => void;
+  onSelectedStyleChange?: (style: MakeupStyle | null) => void;
+};
+
+export function BeautyLab({ presentation = 'classic', isActive = true, requestedStyle, onBrowse, onTutorials, onSelectedStyleChange }: BeautyLabProps = {}) {
+  const guided = presentation === 'guided';
+  const intendedStyleRef = useRef<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
   const cameraVideoRef = useRef<HTMLVideoElement>(null);
   const photoImageRef = useRef<HTMLImageElement>(null);
@@ -345,13 +359,13 @@ export function BeautyLab() {
   const landmarkerRef = useRef<FaceLandmarker | null>(null);
   const landmarkerLoadingRef = useRef<Promise<FaceLandmarker> | null>(null);
   const analysisVersionRef = useRef(0);
-  const objectUrlRef = useRef<string | null>(null);
-  const generatedUrlRef = useRef<string | null>(null);
   const cloudAbortRef = useRef<AbortController | null>(null);
   const cloudLastPhotoRef = useRef<string | null>(null);
 
-  const [previewUrl, setPreviewUrl] = useState<string | null>(null);
-  const [photoName, setPhotoName] = useState("muse-lab-original.jpg");
+  const { photo, reading: photoReading, error: photoInputError, controller: photoSource } = usePhotoSource();
+  const previewUrl = photo?.url || null;
+  const photoName = photo?.name || 'muse-lab-original.jpg';
+  const { result: returnedResult, clear: clearReturnedLook, accept: acceptReturnedLook } = useReturnedLook();
   const [status, setStatus] = useState<AnalysisStatus>("idle");
   const [workspaceView, setWorkspaceView] = useState<'analysis' | 'discover' | 'studio' | 'tutorials'>('analysis');
   const [showCatalogVariants, setShowCatalogVariants] = useState(false);
@@ -373,6 +387,7 @@ export function BeautyLab() {
   const [makeupFocus, setMakeupFocus] = useState<MakeupFocus>("auto");
   const [eyelidSpace, setEyelidSpace] = useState<EyelidSpace>("unknown");
   const [activeStyleId, setActiveStyleId] = useState<string | null>(null);
+  const [handledStyleRequest, setHandledStyleRequest] = useState<number | null>(null);
   const [recommendationExpansion, setRecommendationExpansion] = useState({ key: "", count: 3 });
   const [catalogGroup, setCatalogGroup] = useState<StyleGroup | "all">("all");
   const [catalogQuery, setCatalogQuery] = useState("");
@@ -383,13 +398,14 @@ export function BeautyLab() {
   const [catalogPage, setCatalogPage] = useState({ key: "", count: 12 });
   const [activeTutorialTopic, setActiveTutorialTopic] = useState("makeup");
   const [previewStrength, setPreviewStrength] = useState(70);
-  const [generatedUrl, setGeneratedUrl] = useState<string | null>(null);
-  const [generatedStyleId, setGeneratedStyleId] = useState<string | null>(null);
-  const [generatedLookName, setGeneratedLookName] = useState<string | null>(null);
-  const [generatedFileName, setGeneratedFileName] = useState("muse-lab-makeup.png");
+  const generatedUrl = returnedResult?.url || null;
+  const generatedStyleId = returnedResult?.styleId || null;
+  const generatedLookName = returnedResult?.title || null;
+  const generatedFileName = returnedResult?.fileName || 'muse-lab-makeup.png';
   const [compareMode, setCompareMode] = useState<"illustration" | "generated">("generated");
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [cameraOpen, setCameraOpen] = useState(false);
+  const [lastActive, setLastActive] = useState(isActive);
   const [cameraReady, setCameraReady] = useState(false);
   const [cameraError, setCameraError] = useState<string | null>(null);
   const [videoResults, setVideoResults] = useState<TutorialVideo[][]>([]);
@@ -398,7 +414,7 @@ export function BeautyLab() {
   const [videoAvailability, setVideoAvailability] = useState<boolean[]>([]);
   const [videoStatus, setVideoStatus] = useState<"idle" | "loading" | "ready" | "unavailable">("idle");
   const [videoResultKey, setVideoResultKey] = useState("");
-  const [cloudState, setCloudState] = useState<"checking" | "connected" | "disconnected" | "unavailable">("checking");
+  const [cloudState, setCloudState] = useState<"checking" | "connected" | "disconnected" | "unavailable">(guided ? "disconnected" : "checking");
   const [cloudEmail, setCloudEmail] = useState<string | null>(null);
   const [cloudModel, setCloudModel] = useState<string | null>(null);
   const [cloudLoginPending, setCloudLoginPending] = useState(false);
@@ -406,6 +422,7 @@ export function BeautyLab() {
   const [cloudLoginError, setCloudLoginError] = useState<string | null>(null);
   const [cloudLoginUrl, setCloudLoginUrl] = useState<string | null>(null);
   const [cloudConsent, setCloudConsent] = useState(() => {
+    if (guided) return false;
     try { return typeof window !== "undefined" && window.localStorage.getItem("muse-lab-cloud-consent") === "yes"; }
     catch { return false; }
   });
@@ -438,6 +455,10 @@ export function BeautyLab() {
     () => matches.find((match) => match.id === activeStyleId) ?? recommendedMatches[0] ?? matches[0] ?? null,
     [activeStyleId, matches, recommendedMatches],
   );
+  const selectedResultStyle = status === 'result' ? selectedMatch : null;
+  useEffect(() => {
+    onSelectedStyleChange?.(selectedResultStyle);
+  }, [onSelectedStyleChange, selectedResultStyle]);
   const advice = useMemo(
     () => features && selectedMatch ? createBeautyAdvice(features, selectedMatch, preferences.level, faceShape, faceFullnessChoice, quality?.geometryReliable !== false, matchContext) : null,
     [features, selectedMatch, preferences.level, faceShape, faceFullnessChoice, quality, matchContext],
@@ -455,6 +476,7 @@ export function BeautyLab() {
   const studioStyle = selectedMatch && activeGuide ? { ...selectedMatch, image: activeGuide.image, hairPreset: activeGuide.hairPreset } : selectedMatch;
 
   const refreshCloudConnection = useCallback(async (signal?: AbortSignal) => {
+    if (guided) return;
     try {
       const response = await fetch(`${CHATGPT_BRIDGE_URL}/status`, {
         signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(4000)]) : AbortSignal.timeout(4000),
@@ -481,9 +503,10 @@ export function BeautyLab() {
       setCloudLoginPending(false);
       setCloudLoginError("本机 ChatGPT 连接服务暂不可达。请保留启动网站的黑色窗口，稍后点击重新检查连接。");
     }
-  }, []);
+  }, [guided]);
 
   useEffect(() => {
+    if (guided) return;
     const controller = new AbortController();
     let checking = false;
     const check = async () => {
@@ -501,9 +524,10 @@ export function BeautyLab() {
       window.clearInterval(timer);
       window.removeEventListener("focus", onFocus);
     };
-  }, [cloudLoginPending, refreshCloudConnection]);
+  }, [guided, cloudLoginPending, refreshCloudConnection]);
 
   const connectChatGPT = useCallback(async () => {
+    if (guided) return;
     // Open synchronously from the user's click so popup blockers don't swallow login.
     // The original page and its photo stay in place while the user authorizes.
     const authWindow = window.open("about:blank", "muse-chatgpt-login");
@@ -524,9 +548,10 @@ export function BeautyLab() {
       setCloudLoginPending(false);
       setCloudLoginError(caughtError instanceof Error ? caughtError.message : "无法启动 ChatGPT 登录。");
     }
-  }, []);
+  }, [guided]);
 
   const runCloudAnalysis = useCallback(async () => {
+    if (guided) return;
     const image = photoImageRef.current;
     if (!image?.naturalWidth || cloudState !== "connected" || !cloudConsent) return;
     cloudAbortRef.current?.abort();
@@ -572,17 +597,18 @@ export function BeautyLab() {
     } finally {
       if (cloudAbortRef.current === controller) cloudAbortRef.current = null;
     }
-  }, [activeStyleId, cloudConsent, cloudState, features, preferences, faceShape, faceFullnessChoice, faceFit, matchContext]);
+  }, [guided, activeStyleId, cloudConsent, cloudState, features, preferences, faceShape, faceFullnessChoice, faceFit, matchContext]);
 
   useEffect(() => {
     if (!previewUrl || !photoImageRef.current?.naturalWidth || !cloudConsent || cloudState !== "connected") return;
+    if (guided) return;
     if (cloudLastPhotoRef.current === previewUrl) return;
     cloudLastPhotoRef.current = previewUrl;
     void runCloudAnalysis();
-  }, [cloudConsent, cloudState, previewUrl, runCloudAnalysis, status]);
+  }, [guided, cloudConsent, cloudState, previewUrl, runCloudAnalysis, status]);
 
   useEffect(() => {
-    if (status !== "result" || !advice) return;
+    if (status !== "result" || !advice || !isActive || (guided && workspaceView !== 'tutorials')) return;
     const controller = new AbortController();
     const timer = window.setTimeout(() => {
       // Retrieval must not undo a scope the user chose during the debounce.
@@ -608,14 +634,13 @@ export function BeautyLab() {
       if (!controller.signal.aborted) { setVideoStatus("unavailable"); setVideoResultKey(videoSearchKey); }
     }); }, 350);
     return () => { window.clearTimeout(timer); controller.abort(); };
-  }, [advice, status, videoSearchKey]);
+  }, [advice, status, videoSearchKey, guided, workspaceView, isActive]);
 
   useEffect(() => {
     return () => {
       landmarkerRef.current?.close();
       landmarkerRef.current = null;
       cloudAbortRef.current?.abort();
-      if (generatedUrlRef.current) URL.revokeObjectURL(generatedUrlRef.current);
     };
   }, []);
 
@@ -630,7 +655,7 @@ export function BeautyLab() {
   }, [status, landmarks, selectedMatch, previewStrength]);
 
   useEffect(() => {
-    if (!cameraOpen) return;
+    if (!cameraOpen || !isActive) return;
     let active = true;
     let stream: MediaStream | null = null;
     const cameraTimeout = window.setTimeout(() => {
@@ -668,30 +693,14 @@ export function BeautyLab() {
       window.clearTimeout(cameraTimeout);
       stream?.getTracks().forEach((track) => track.stop());
     };
-  }, [cameraOpen]);
+  }, [cameraOpen, isActive]);
 
   const clearGeneratedOutput = useCallback(() => {
-    if (generatedUrlRef.current) URL.revokeObjectURL(generatedUrlRef.current);
-    generatedUrlRef.current = null;
-    setGeneratedUrl(null);
-    setGeneratedStyleId(null);
-    setGeneratedLookName(null);
+    clearReturnedLook();
     setCompareMode("generated");
-  }, []);
+  }, [clearReturnedLook]);
 
-  const selectPhoto = useCallback((file?: File) => {
-    if (!file) return;
-    if (!file.type.startsWith("image/")) {
-      setError("请选择 JPG、PNG、WEBP 或手机相册中的图片。");
-      setStatus("error");
-      return;
-    }
-    if (file.size > 18 * 1024 * 1024) {
-      setError("这张照片超过 18 MB，请换一张体积更小的照片。");
-      setStatus("error");
-      return;
-    }
-
+  const acceptNewPhoto = useCallback(() => {
     analysisVersionRef.current++;
     clearGeneratedOutput();
     cloudAbortRef.current?.abort();
@@ -701,17 +710,12 @@ export function BeautyLab() {
     setCloudSearchNote(null);
     setCloudError(null);
     setCloudStatus("idle");
-    if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current);
-    const url = URL.createObjectURL(file);
-    objectUrlRef.current = url;
-    setPreviewUrl(url);
-    setPhotoName(file.name || "muse-lab-original.jpg");
     setCatalogQuery(""); setCatalogGroup("all"); setCatalogCollection("all"); setCatalogSort("recommended");
     setLandmarks(null);
     setFeatures(null);
     setQuality(null);
     setPhotoComplexion(null); setComplexionChoice("auto"); setSkinUndertone("unknown");
-    setActiveStyleId(null);
+    setActiveStyleId(guided ? intendedStyleRef.current : null);
     setFaceShapeChoice("auto");
     setFaceGuideId(null);
     setFaceFullnessChoice("unspecified");
@@ -727,7 +731,11 @@ export function BeautyLab() {
     setStage("照片已就绪");
     setWorkspaceView('analysis');
     setStatus("ready");
-  }, [clearGeneratedOutput]);
+  }, [clearGeneratedOutput, guided]);
+
+  const selectPhoto = useCallback((file?: File) => {
+    void photoSource.select(file, acceptNewPhoto);
+  }, [photoSource, acceptNewPhoto]);
 
   async function getLandmarker() {
     if (landmarkerRef.current) return landmarkerRef.current;
@@ -864,8 +872,10 @@ export function BeautyLab() {
       setVideoStatus("loading");
       setVideoResults([]);
       setStatus("result");
+      if (guided) setWorkspaceView('discover');
       window.setTimeout(() => {
-        if (isCurrentPhoto()) resultSectionRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+        const section = resultSectionRef.current;
+        if (isCurrentPhoto() && section && !section.closest('[hidden]')) section.scrollIntoView({ behavior: "smooth", block: "start" });
       }, 80);
     } catch (caughtError) {
       if (!isCurrentPhoto()) return;
@@ -888,9 +898,7 @@ export function BeautyLab() {
     setCloudSearchNote(null);
     setCloudError(null);
     setCloudStatus("idle");
-    if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current);
-    objectUrlRef.current = null;
-    setPreviewUrl(null);
+    photoSource.clear();
     setStatus("idle");
     setProgress(0);
     setStage("等待照片");
@@ -899,9 +907,8 @@ export function BeautyLab() {
     setFeatures(null);
     setQuality(null);
     setPhotoComplexion(null); setComplexionChoice("auto"); setSkinUndertone("unknown");
-    setActiveStyleId(null);
+    setActiveStyleId(guided ? intendedStyleRef.current : null);
     setPreviewStrength(70);
-    setPhotoName("muse-lab-original.jpg");
     setCatalogQuery(""); setCatalogGroup("all"); setCatalogCollection("all"); setCatalogSort("recommended");
     setFaceShapeChoice("auto");
     setFaceGuideId(null);
@@ -913,7 +920,7 @@ export function BeautyLab() {
     setVideoAvailability([]);
     setVideoStatus("idle");
     if (fileInputRef.current) fileInputRef.current.value = "";
-  }, [clearGeneratedOutput]);
+  }, [clearGeneratedOutput, guided, photoSource]);
 
   function captureCameraPhoto() {
     const video = cameraVideoRef.current;
@@ -965,16 +972,20 @@ export function BeautyLab() {
     clearGeneratedOutput();
     invalidateCloudSuggestion();
     setPreferences((current) => ({ ...current, ...changes }));
-    if (resetSelection) setActiveStyleId(null);
+    if (resetSelection && !guided) setActiveStyleId(null);
     setVideoResults([]);
     setVideoAvailability([]);
     setVideoStatus("loading");
   }
 
   function chooseStyle(id: string) {
+    if (guided) intendedStyleRef.current = id;
     // Clicking the automatic first choice is still an explicit choice: pin it
     // so later contour or cheek corrections cannot silently replace the look.
-    if (activeStyleId === id && selectedMatch?.id === id && !faceGuideId && !fullnessGuideId) return;
+    if (selectedMatch?.id === id && !faceGuideId && !fullnessGuideId) {
+      setActiveStyleId(id);
+      return;
+    }
     clearGeneratedOutput();
     invalidateCloudSuggestion();
     setFaceGuideId(null);
@@ -986,6 +997,12 @@ export function BeautyLab() {
     setVideoAvailability([]);
     setVideoStatus("loading");
   }
+
+  // Gallery intent survives upload and navigation without remounting the engine.
+  useEffect(() => {
+    if (!guided || !requestedStyle || !MAKEUP_STYLES.some(style => style.id === requestedStyle.id)) return;
+    intendedStyleRef.current = requestedStyle.id;
+  }, [guided, requestedStyle]);
 
   function choosePersonalMatch(focus: MakeupFocus, eyelid: EyelidSpace) {
     if (focus === makeupFocus && eyelid === eyelidSpace) return;
@@ -1010,7 +1027,11 @@ export function BeautyLab() {
     setFaceShapeChoice(choice);
     setFaceGuideId(guideId);
     setFullnessGuideId(null);
-    if (guideId) setActiveStyleId(faceShapeProfile(guideId).styleId);
+    if (guideId) {
+      const styleId = faceShapeProfile(guideId).styleId;
+      setActiveStyleId(styleId);
+      if (guided) intendedStyleRef.current = styleId;
+    }
     setVideoResults([]);
     setVideoAvailability([]);
     setVideoStatus("loading");
@@ -1024,6 +1045,7 @@ export function BeautyLab() {
     if (guideId) {
       setFaceGuideId(null);
       setActiveStyleId(faceFullnessProfile(guideId)!.styleId);
+      if (guided) intendedStyleRef.current = faceFullnessProfile(guideId)!.styleId;
     }
     setVideoResults([]);
     setVideoAvailability([]);
@@ -1098,9 +1120,46 @@ export function BeautyLab() {
   } as CSSProperties;
   const hasGeneratedForSelection = Boolean(generatedUrl && selectedMatch && generatedStyleId === selectedMatch.id);
   const showingGenerated = hasGeneratedForSelection && compareMode === "generated";
+  const intendedStyle = MAKEUP_STYLES.find(style => style.id === activeStyleId || (!activeStyleId && style.id === requestedStyle?.id));
+  const MatchContainer = guided ? 'div' : 'details';
+  const PreferenceContainer = guided ? 'details' : 'div';
+  const preferenceSummary = [
+    OCCASIONS.find(item => item.id === preferences.occasion)?.label,
+    INTENSITIES.find(item => item.id === preferences.intensity)?.label,
+    PALETTES.find(item => item.id === preferences.palette)?.label,
+  ].filter(Boolean).join(' · ');
+  // Adjust dependent session state before children commit a changed gallery
+  // request. The photo remains mounted; a previous approval cannot flash back.
+  if (guided && requestedStyle && requestedStyle.requestId !== handledStyleRequest && MAKEUP_STYLES.some(style => style.id === requestedStyle.id)) {
+    setHandledStyleRequest(requestedStyle.requestId);
+    setActiveStyleId(requestedStyle.id);
+    if (selectedMatch?.id !== requestedStyle.id || faceGuideId || fullnessGuideId) {
+      setFaceGuideId(null); setFullnessGuideId(null);
+      clearGeneratedOutput();
+      setWorkspaceView('discover');
+    }
+  }
+  if (lastActive !== isActive) {
+    setLastActive(isActive);
+    if (!isActive) setCameraOpen(false);
+  }
   return (
-    <main className="muse-workspace min-h-screen bg-[var(--paper)] text-[var(--ink)]">
-      <header className="site-header">
+    <div className={`muse-workspace min-h-screen bg-[var(--paper)] text-[var(--ink)]${guided ? ' guided-studio' : ''}`}>
+      {(photoReading || photoInputError) && <div className="photo-source-message" role={photoInputError ? 'alert' : 'status'}>
+        <span>{photoInputError || '正在读取新照片…'}{previewUrl && photoInputError && <small>当前照片和方案已保留，可重新选择。</small>}</span>
+        <button type="button" onClick={photoReading ? photoSource.cancelRead : photoSource.dismissError}>{photoReading ? '取消替换' : '知道了'}</button>
+      </div>}
+      {guided && <nav className="guided-steps" aria-label="试妆步骤">{([
+        ['analysis', '1', '照片与分析', 'analysis-panel'], ['discover', '2', '选择妆发', 'selection-panel'], ['studio', '3', '确认与出图', 'studio-panel'],
+      ] as const).map(([id, number, label, panel]) => <button key={id} type="button" aria-current={(status !== 'result' ? id === 'analysis' : workspaceView === id) ? 'step' : undefined} aria-controls={status !== 'result' ? 'analyze' : panel} disabled={status !== 'result' && id !== 'analysis'} onClick={() => setWorkspaceView(id)}><span>{number}</span>{label}</button>)}</nav>}
+      {guided && status === 'result' && <div className="guided-photo-status"><span>本次照片 · {photoName}</span><button type="button" onClick={() => fileInputRef.current?.click()}><RotateCcw size={15} />更换照片</button></div>}
+      {guided && intendedStyle && status !== 'result' && <div className="guided-selection">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src={intendedStyle.image} alt={intendedStyle.name} width={66} height={80} />
+        <div><strong>想试：{intendedStyle.name}</strong><p>上传照片后，为这款妆发准备你的个人方案。</p></div>
+        <button type="button" onClick={onBrowse}>换一款</button>
+      </div>}
+      {!guided && <header className="site-header">
         <a className="brand" href={status === 'result' ? '#result' : '#top'} onClick={() => setWorkspaceView('analysis')} aria-label="MUSE LAB 首页">
           <span>MUSE LAB</span>
           <small>MAKEUP STUDIO</small>
@@ -1128,14 +1187,14 @@ export function BeautyLab() {
             </DialogContent>
           </Dialog>
         </nav>
-      </header>
-      {status === "result" && selectedMatch && <nav className="workspace-rail" aria-label="个人妆发工作区"><span><b>当前妆容</b>{selectedMatch.name}</span><div>{([
+      </header>}
+      {!guided && status === "result" && selectedMatch && <nav className="workspace-rail" aria-label="个人妆发工作区"><span><b>当前妆容</b>{selectedMatch.name}</span><div>{([
         ['analysis', '01 照片分析', 'analysis-panel'], ['discover', '02 挑选妆发', 'selection-panel'],
         ['studio', '03 本人出图', 'studio-panel'], ['tutorials', '04 跟练教程', 'tutorials'],
       ] as const).map(([id, label, panel]) => <button type="button" key={id} aria-pressed={workspaceView === id} aria-controls={panel} onClick={() => setWorkspaceView(id)}>{label}</button>)}</div></nav>}
 
       <section id="top" className="hero-shell" hidden={status === 'result'}>
-        <div className="hero-copy">
+        {!guided && <div className="hero-copy">
           <p className="eyebrow">AI FOR YOUR LOOK / LOCAL PREVIEW</p>
           <h1>
             看见适合你的
@@ -1150,7 +1209,7 @@ export function BeautyLab() {
           <a className="down-link" href="#analyze">
             开始分析 <ArrowDown aria-hidden="true" />
           </a>
-        </div>
+        </div>}
 
         <section id="analyze" className="upload-card" aria-labelledby="upload-title">
           <div className="card-topline">
@@ -1160,7 +1219,7 @@ export function BeautyLab() {
             </span>
           </div>
 
-          <details className="cloud-connect-panel" aria-label="ChatGPT 可选云端分析">
+          {!guided && <details className="cloud-connect-panel" aria-label="ChatGPT 可选云端分析">
             <summary>可选云端文字建议 · 本地分析与手动出图无需连接</summary>
             <div>
               <span className="advice-kicker">OPTIONAL / 仅用于 GPT 看图与联网</span>
@@ -1207,7 +1266,7 @@ export function BeautyLab() {
             </div>
             {cloudLoginError && <span className="cloud-connect-error" role="alert">连接未完成：{cloudLoginError}</span>}
             {cloudError && <span className="cloud-connect-error" role="alert">{cloudError}</span>}
-          </details>
+          </details>}
 
           <div
             className={`upload-stage ${dragActive ? "is-dragging" : ""}`}
@@ -1229,7 +1288,7 @@ export function BeautyLab() {
                   alt="已选择的待分析照片"
                   onLoad={() => {
                     if (status === "ready") void analyzePhoto();
-                    if (previewUrl && cloudState === "connected" && cloudConsent && cloudLastPhotoRef.current !== previewUrl) {
+                    if (!guided && previewUrl && cloudState === "connected" && cloudConsent && cloudLastPhotoRef.current !== previewUrl) {
                       cloudLastPhotoRef.current = previewUrl;
                       void runCloudAnalysis();
                     }
@@ -1327,11 +1386,11 @@ export function BeautyLab() {
               </>
             )}
           </div>
-          <p className="privacy-line">照片默认只在浏览器分析。会员出图不需要本站账号连接：确认方案后由你去 ChatGPT 上传原图、生成并导回。可选的 GPT 看图建议需另行连接和允许发送照片。</p>
+          <p className="privacy-line">{guided ? '照片在本机分析。确认方案后，复制指令到 ChatGPT 生成图片，再把结果导回这里。' : '照片默认只在浏览器分析。会员出图不需要本站账号连接：确认方案后由你去 ChatGPT 上传原图、生成并导回。可选的 GPT 看图建议需另行连接和允许发送照片。'}</p>
         </section>
       </section>
 
-      <Dialog open={cameraOpen} onOpenChange={setCameraOpen}>
+      <Dialog open={cameraOpen && isActive} onOpenChange={setCameraOpen}>
         <DialogContent className="camera-dialog">
           <DialogHeader>
             <DialogTitle>拍摄正脸照片</DialogTitle>
@@ -1365,8 +1424,8 @@ export function BeautyLab() {
         </DialogContent>
       </Dialog>
 
-      {status !== 'result' && <CreatorLibrary />}
-      <section id="method" className="method-strip" aria-label="分析流程" hidden={status === 'result'}>
+      {!guided && status !== 'result' && <CreatorLibrary />}
+      <section id="method" className="method-strip" aria-label="分析流程" hidden={guided || status === 'result'}>
         <span>FACE LANDMARKS</span>
         <strong>关键点识别</strong>
         <span>PROPORTION</span>
@@ -1375,7 +1434,7 @@ export function BeautyLab() {
         <strong>妆容探索</strong>
       </section>
 
-      {status === "error" && previewUrl && (
+      {!guided && status === "error" && previewUrl && (
         <section className="cloud-result-panel cloud-fallback" aria-label="本地分析失败时的 ChatGPT 建议">
           <div className="cloud-result-heading"><div><span className="advice-kicker">FALLBACK / 云端可选</span><h3>本地关键点未完成，仍可看 GPT 建议</h3></div>
             <Button type="button" variant="outline" className="pill-button outline-button" onClick={() => void analyzePhoto()}>重试本地关键点</Button>
@@ -1480,10 +1539,11 @@ export function BeautyLab() {
 
           <FaceShapeFit metrics={features} choice={faceShapeChoice} fullness={faceFullnessChoice}
             geometryReliable={quality.geometryReliable}
+            onViewRecommendations={() => setWorkspaceView('discover')}
             onChoose={(choice) => chooseFaceShape(choice)} onUseReference={(id) => chooseFaceShape(id, id)}
             onFullnessChoose={(choice) => chooseFaceFullness(choice)} onUseFullnessReference={(id) => chooseFaceFullness(id, id)} />
 
-          <details className="studio-disclosure" open={cloudAdvice || cloudStatus === "analyzing" || cloudStatus === "searching" ? true : undefined}>
+          {!guided && <details className="studio-disclosure" open={cloudAdvice || cloudStatus === "analyzing" || cloudStatus === "searching" ? true : undefined}>
           <summary>可选 GPT 看图建议 · 手动会员出图无需连接</summary>
           <section className="cloud-result-panel" aria-label="ChatGPT 妆发建议">
             <div className="cloud-result-heading">
@@ -1526,24 +1586,32 @@ export function BeautyLab() {
             </div>}
             {cloudSearchNote && <p className="cloud-search-note">{cloudSearchNote}</p>}
           </section>
-          </details>
+          </details>}
           <div className="workspace-next"><p>识别结果可校正，不满意再改；不必先手选脸型才能继续。</p><button type="button" onClick={() => setWorkspaceView('discover')}>去挑选妆发 <ArrowRight size={17} /></button></div>
           </div>
 
           <section className="look-lab" aria-label="妆容探索与进阶步骤">
             <div id="selection-panel" hidden={workspaceView !== 'discover'}>
-            <CreatorLibrary />
-            <details className="local-match-disclosure">
-            <summary>基于我的照片选妆 <span>已有原创配方 · 与博主原帖分开</span></summary>
-            <div className="look-lab-heading">
+            {!guided && <CreatorLibrary />}
+            <MatchContainer className="local-match-disclosure">
+            {!guided && <summary>基于我的照片选妆 <span>已有原创配方 · 与博主原帖分开</span></summary>}
+            {guided ? <div className="guided-choice-heading"><div><h2>选择想试的妆发</h2><p>先选喜欢的风格，下一步核对放在你脸上的方案。</p></div><button type="button" className="workspace-secondary" onClick={onBrowse}>逛全部妆发 <ArrowRight size={16} /></button></div> : <div className="look-lab-heading">
               <div>
                 <p className="eyebrow">LOOK STUDIO / 你的妆容方向</p>
                 <h2>按你的条件，筛出可尝试的方向。</h2>
               </div>
               <p>系统先比较本人比例和明确偏好。参考人物展示风格，不是你的生成结果。</p>
-            </div>
+            </div>}
 
-            <div className="catalog-discover"><p>{MAKEUP_STYLES.length} 款独立参考 · 可自由选妆，不会自动生成。</p><a href="#style-library" onClick={() => { setCatalogOpen(true); setCatalogQuery(""); setCatalogGroup("all"); setCatalogCollection("all"); }}>打开完整图库 <ArrowRight size={16} /></a></div>
+            {guided && <div className="guided-plan-action" aria-label="当前选中的妆发与下一步">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={selectedMatch.image} alt={`${selectedMatch.name}已选参考`} width={60} height={72} />
+              <div><span>当前选择</span><strong>{selectedMatch.name}</strong><p>进入方案后，由你确认是否准备出图。</p></div>
+              <button type="button" className="workspace-primary" onClick={() => setWorkspaceView('studio')}>看我的方案 <ArrowRight size={17} /></button>
+            </div>}
+            {!guided && <div className="catalog-discover"><p>{MAKEUP_STYLES.length} 款独立参考 · 可自由选妆，不会自动生成。</p><a href="#style-library" onClick={() => { setCatalogOpen(true); setCatalogQuery(""); setCatalogGroup("all"); setCatalogCollection("all"); }}>打开完整图库 <ArrowRight size={16} /></a></div>}
+            <PreferenceContainer className={guided ? 'guided-preferences' : undefined}>
+            {guided && <summary><span><strong>调整推荐条件</strong><small>{preferenceSummary}</small></span><span className="guided-preferences-edit">修改条件</span></summary>}
             <div className="preference-panel">
               <div className="preference-group" aria-label="选择场合">
                 <strong>01 场合</strong>
@@ -1609,11 +1677,14 @@ export function BeautyLab() {
 
             <ComplexionFit photo={photoComplexion} choice={complexionChoice} target={complexion} undertone={skinUndertone} onChange={chooseComplexion} />
             </details>
+            </PreferenceContainer>
             <details className="studio-disclosure matching-evidence"><summary>{!quality.geometryReliable ? "比例受限 · 按偏好比较" : !faceShape ? "轮廓未确定 · 可继续选妆" : "已使用本人比例与轮廓 · 查看依据"}</summary><p>{faceShapeChoice === "auto" ? !faceShape ? "无需先手动选脸型即可继续推荐；不强行采用单一轮廓模板。所有妆容仍可选择。" : "已自动采用初步轮廓布局，判断不对时可手动更改。" : "当前轮廓由你手动确认，优先于自动推测。"} 面颊和眼皮信息由本人补充。先满足场合、浓淡、色调与重点，再比较照片表观深浅及本人位置；不判断种族、族裔或国籍，也不是最佳适配率。</p></details>
             <div id="recommendations"><RecommendationCards styles={recommendedMatches} selectedId={selectedMatch.id} onSelect={chooseStyle}
+              compact={guided}
+              browseHref={guided ? '/?view=discover' : '#style-library'}
               metrics={features} preferences={preferences} context={matchContext} faceShape={faceShape} fullness={faceFullnessChoice}
               eligibleCount={recommendationPlan.eligibleCount} photoUrl={previewUrl}
-              onBrowseAll={() => { setCatalogOpen(true); setWorkspaceView('discover'); }}
+              onBrowseAll={() => { if (guided) onBrowse?.(); else { setCatalogOpen(true); setWorkspaceView('discover'); } }}
               onShowMore={() => setRecommendationExpansion({ key: recommendationKey, count: Math.min(recommendationCount + 3, recommendationPlan.eligibleCount) })} /></div>
 
             <details className="placement-fit-explanation">
@@ -1626,7 +1697,7 @@ export function BeautyLab() {
               <small>比较的是摆放调整步骤，不是脸型好坏或已验证适配度。照片比例受限时只使用你的手动补充；自选参考与出图工作台手动设置优先。</small>
             </details>
             <div className="workspace-next"><p>已选 {selectedMatch.name} · 仅选择，不会自动出图。</p><button type="button" onClick={() => setWorkspaceView('studio')}>查看本人出图方案 <ArrowRight size={17} /></button></div>
-            </details>
+            </MatchContainer>
             </div>
             <div id="studio-panel" hidden={workspaceView !== 'studio'}>
             <div className="look-compare" style={{ "--match-color": selectedMatch.color } as CSSProperties}>
@@ -1675,20 +1746,15 @@ export function BeautyLab() {
                 : "两侧都是同一张照片；右侧仅按关键点叠加可调的眼、颊、唇妆色，不能预测真实上妆效果。已有妆容会影响预览，建议用素颜或淡妆正脸照。"}</span>
             </div>}
 
-            <div id="image-workbench"><ChatGPTMakeupStudio key={`${previewUrl}:${selectedMatch.id}:${faceGuideId}:${fullnessGuideId}`}
-              configurationKey={`${JSON.stringify(preferences)}:${faceShapeChoice}:${faceFullnessChoice}:${makeupFocus}:${eyelidSpace}:${complexionChoice}:${skinUndertone}:${photoComplexion?.lightness}:${JSON.stringify(features)}`}
+            <div id="image-workbench"><ChatGPTMakeupStudio key={`${previewUrl}:${selectedMatch.id}`}
+              isActive={isActive && workspaceView === 'studio'}
+              configurationKey={`${JSON.stringify(preferences)}:${faceShapeChoice}:${faceFullnessChoice}:${makeupFocus}:${eyelidSpace}:${complexionChoice}:${skinUndertone}:${photoComplexion?.lightness}:${JSON.stringify(features)}:${studioStyle?.image}:${studioStyle?.hairPreset}:${faceGuideId}:${fullnessGuideId}`}
               photoUrl={previewUrl ?? ""} photoName={photoName} style={studioStyle ?? selectedMatch} preferences={preferences} metrics={features}
               personalPlacementNotes={personalPlacementNotes} geometryReliable={quality.geometryReliable} contourReliable={matchContext.contourReliable}
               faceShape={faceShape} fullness={faceFullnessChoice} referenceLabel={activeFullnessGuide ? `${activeFullnessGuide.label}面颊 · ${selectedMatch.name}原创妆发参考（仅为面颊状态示例，不复制其脸型与体积）` : activeFaceGuide ? `${activeFaceGuide.label}轮廓 · ${selectedMatch.name}原创妆发参考` : undefined}
               onInvalidate={clearGeneratedOutput}
               onImport={(result) => {
-                if (generatedUrlRef.current) URL.revokeObjectURL(generatedUrlRef.current);
-                const url = URL.createObjectURL(result.blob);
-                generatedUrlRef.current = url;
-                setGeneratedUrl(url);
-                setGeneratedStyleId(selectedMatch.id);
-                setGeneratedLookName(result.title);
-                setGeneratedFileName(result.fileName);
+                acceptReturnedLook({ ...result, styleId: selectedMatch.id });
                 setCompareMode("generated");
               }} /></div>
 
@@ -1725,10 +1791,10 @@ export function BeautyLab() {
                 <h4>{region.region}</h4><dl><dt>本款配色与质地</dt><dd>{region.target}</dd><dt>按本人位置摆放</dt><dd>{region.placement}</dd></dl>
               </article>)}</div>
             </details>}
-            <div className="workspace-next"><button type="button" onClick={() => setWorkspaceView('discover')}>返回选妆</button><button type="button" onClick={() => setWorkspaceView('tutorials')}>查看步骤与教程 <ArrowRight size={17} /></button></div>
+            <div className="workspace-next"><button type="button" onClick={() => setWorkspaceView('discover')}>返回选妆</button><button type="button" onClick={() => { if (guided && onTutorials) onTutorials(selectedMatch); else setWorkspaceView('tutorials'); }}>查看本款步骤与教程 <ArrowRight size={17} /></button></div>
             </div>
 
-            <div hidden={workspaceView !== 'discover'}>
+            <div hidden={guided || workspaceView !== 'discover'}>
             <details id="style-library" className="studio-disclosure catalog-disclosure" open={catalogOpen} onToggle={event => setCatalogOpen(event.currentTarget.open)}>
             <summary>已有原创图库 <span>{MAKEUP_STYLES.length} 款保留 · 相近妆效合并入口 · 展开筛选</span></summary>
             <div className="catalog-title"><div><span>STYLE LIBRARY / {MAKEUP_STYLES.length} 种妆容方向</span><h3>寻找另一种风格。</h3></div><small>每款都有独立原创成年人物参考；图片、配方与出图指令一一对应，不复制模特五官。</small></div>
@@ -1775,6 +1841,7 @@ export function BeautyLab() {
           </section>
 
           <section id="tutorials" className="advice-section" aria-label="根据照片生成的妆发建议" hidden={workspaceView !== 'tutorials'}>
+            {guided && <div className="workspace-next"><button type="button" onClick={() => setWorkspaceView('studio')}>返回出图方案</button><button type="button" onClick={() => onTutorials?.(selectedMatch)}>浏览本款图文教程库 <ArrowRight size={17} /></button></div>}
             <div className="advice-heading">
               <div>
                 <p className="eyebrow">YOUR PLAN / 技巧与教程</p>
@@ -1867,7 +1934,7 @@ export function BeautyLab() {
         </section>
       )}
 
-      <section className="principle-section" aria-labelledby="principle-title" hidden={status === 'result'}>
+      <section className="principle-section" aria-labelledby="principle-title" hidden={guided || status === 'result'}>
         <p className="eyebrow">HOW IT WORKS / 三个步骤</p>
         <div className="principle-grid">
           <h2 id="principle-title">结构给出方向，<br />喜好由你决定。</h2>
@@ -1879,10 +1946,10 @@ export function BeautyLab() {
         </div>
       </section>
 
-      <footer id="privacy">
+      {!guided && <footer id="privacy">
         <span>MUSE LAB / 2026</span>
         <span>本地工作台 · AI 技法示意与博主原帖分开 · 照片本地分析</span>
-      </footer>
-    </main>
+      </footer>}
+    </div>
   );
 }

@@ -2,6 +2,7 @@
 // used on the page and in export prompts. Do not infer the eye technique from a
 // whole-look name, or from prohibitions such as “不做烟熏 / 不加铜金”.
 // These are retrieval aliases, not a claim that a video's content is verified.
+import { canonicalReferenceId, EASTASIA_REFERENCE_VARIANTS } from './eastasia-reference-variants.ts';
 type SearchTerm = { query: string; english: string; terms: string[] };
 const COLORS = {
   grapefruit: { query: "西柚粉珊瑚", english: "grapefruit pink coral", terms: ["西柚", "粉珊瑚", "pink coral", "grapefruit", "salmon pink"] },
@@ -237,8 +238,15 @@ export const MAKEUP_TUTORIAL_BRIEFS: Record<string, Brief> = {
   "pink-graphic": ["pink", "graphic", "pink", "matte"],
 };
 
+for (const variant of EASTASIA_REFERENCE_VARIANTS) MAKEUP_TUTORIAL_BRIEFS[variant.id] = MAKEUP_TUTORIAL_BRIEFS[variant.baseId];
+
 export function makeupTutorialTargets(id?: string) {
+  id = canonicalReferenceId(id);
   const brief = id && Object.hasOwn(MAKEUP_TUTORIAL_BRIEFS, id) ? MAKEUP_TUTORIAL_BRIEFS[id] : undefined;
   if (!brief) return null; // Unknown/custom recipes retain the conservative fallback.
-  return { eyeColor: COLORS[brief[0]], eyeTechniqueId: brief[1], eyeTechnique: EYE_TECHNIQUES[brief[1]], lipColor: COLORS[brief[2]], lipFinishId: brief[3], lipFinish: LIP_FINISHES[brief[3]], secondaryLipColor: brief[4] ? COLORS[brief[4]] : null, secondaryEyeColor: brief[5] ? COLORS[brief[5]] : null };
+  const eyeTechnique = id === 'cat-eye' ? {
+    query: '短上扬猫眼线', english: 'short upturned cat eyeliner',
+    terms: ['上扬眼线', '上扬猫眼', '猫眼线', '猫眼眼线', 'cat eyeliner', 'cat eye liner', 'cat-eye liner', 'upturned eyeliner'],
+  } : EYE_TECHNIQUES[brief[1]];
+  return { eyeColor: COLORS[brief[0]], eyeTechniqueId: brief[1], eyeTechnique, lipColor: COLORS[brief[2]], lipFinishId: brief[3], lipFinish: LIP_FINISHES[brief[3]], secondaryLipColor: brief[4] ? COLORS[brief[4]] : null, secondaryEyeColor: brief[5] ? COLORS[brief[5]] : null };
 }

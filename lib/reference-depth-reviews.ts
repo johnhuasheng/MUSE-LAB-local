@@ -21,5 +21,10 @@ export const REFERENCE_DEPTH_REVIEWS: Record<string, ComplexionDepth | 'unknown'
   'editorial-blue': 'light', 'french-berry': 'light', 'grunge-kohl': 'light-medium',
   'grapefruit-fine-spark': 'light', 'rose-lower-lip-glow': 'light',
   'bronze-terra': 'unknown',
+  // 2026-10-04: visually reviewed the six actual WebP outputs in neutral light.
+  // These approximate browsing bins are not real undertone or ethnicity labels.
+  'ea-office-taupe': 'light-medium', 'ea-soft-cat': 'light-medium',
+  'ea-hongkong-red': 'medium', 'ea-apricot-bob': 'light',
+  'ea-rose-bridal': 'light-medium', 'ea-smoky-mono': 'medium',
 };
-export const REFERENCE_DEPTH_REVIEW_DATE = '2026-10-02';
+export const REFERENCE_DEPTH_REVIEW_DATE = '2026-10-04';

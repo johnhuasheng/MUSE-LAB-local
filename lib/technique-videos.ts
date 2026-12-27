@@ -1,4 +1,5 @@
 import { makeupTutorialTargets } from "./makeup-tutorial-targets.ts";
+import { canonicalReferenceId } from './eastasia-reference-variants.ts';
 
 type TechniqueVideo = { technique: string; mediaType?: "video" | "article"; hairPreset?: string; lipFinish?: string; styleIds?: string[]; title: string; author: string; url: string; practice: string; mismatch: string; checkedAt: string; evidence?: string; sourcePage?: string; reviewLevel?: "text" | "segments" };
 // Public creator pages were checked for title/author/description on this date.
@@ -39,6 +40,7 @@ export function techniqueSourceLabel(source: { mediaType?: string; url: string }
 }
 
 export function techniqueVideosFor(styleId: string, scopeId: string, hairPreset?: string) {
+  styleId = canonicalReferenceId(styleId)!;
   if (scopeId === "contour-technique") return TECHNIQUE_VIDEOS.filter(video => video.technique === "cheek" && video.styleIds?.includes(styleId));
   if (scopeId === "hair-technique") return TECHNIQUE_VIDEOS.filter(video => video.hairPreset && video.hairPreset === hairPreset && (!video.styleIds || video.styleIds.includes(styleId)) && (styleId !== "brown-lower-lash-sketch" || hairPreset !== "half-up" || video.styleIds?.includes(styleId)) && (styleId !== "grapefruit-fine-spark" || hairPreset !== "natural-layers" || video.styleIds?.includes(styleId)));
   if (scopeId === "lips") {

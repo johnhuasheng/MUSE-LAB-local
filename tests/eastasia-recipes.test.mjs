@@ -9,6 +9,7 @@ import { EASTASIA_STUDIO_RECIPES } from "../lib/makeup-eastasia-studio.ts";
 import { EASTASIA_DETAIL_RECIPES } from "../lib/makeup-eastasia-detail.ts";
 import { EASTASIA_ACCENT_RECIPES } from "../lib/makeup-eastasia-accent.ts";
 import { EASTASIA_FINISH_RECIPES } from "../lib/makeup-eastasia-finish.ts";
+import { EASTASIA_REFERENCE_VARIANTS } from '../lib/eastasia-reference-variants.ts';
 import { MAKEUP_STYLES, filterMakeupCatalog, DEFAULT_PREFERENCES, rankMakeupStyles } from "../lib/makeup-catalog.ts";
 import { createPersonalizedMakeup } from "../lib/personalized-makeup.ts";
 import { personalEyeTechniqueFit } from "../lib/eye-technique-fit.ts";
@@ -43,7 +44,7 @@ test("四款新参考不借图，源PNG/WebP与完整提示保留，人物属性
   }
 });
 test("东亚风格分组只筛款式，不判断用户身份，也不替换旧分组", () => {
-  assert.deepEqual(filterMakeupCatalog(MAKEUP_STYLES, "", "all", "eastasia", "recommended").map(item => item.id), [...EASTASIA_RECIPES, ...EASTASIA_EXPANDED_RECIPES, ...EASTASIA_STUDIO_RECIPES, ...EASTASIA_DETAIL_RECIPES, ...EASTASIA_ACCENT_RECIPES, ...EASTASIA_FINISH_RECIPES].map(item => item.id));
+  assert.deepEqual(filterMakeupCatalog(MAKEUP_STYLES, "", "all", "eastasia", "recommended").map(item => item.id), [...EASTASIA_RECIPES, ...EASTASIA_EXPANDED_RECIPES, ...EASTASIA_STUDIO_RECIPES, ...EASTASIA_DETAIL_RECIPES, ...EASTASIA_ACCENT_RECIPES, ...EASTASIA_FINISH_RECIPES, ...EASTASIA_REFERENCE_VARIANTS].map(item => item.id));
   assert.equal(filterMakeupCatalog(MAKEUP_STYLES, "", "all", "tutorial", "recommended").length, 2);
   assert.equal(new Set(MAKEUP_STYLES.map(item => item.id)).size, MAKEUP_STYLES.length);
 });

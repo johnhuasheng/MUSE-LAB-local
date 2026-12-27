@@ -51,7 +51,7 @@ test("下根、上下睫及内角技法不借上眼皮空间加减分，未知�
 
 test("上根精细线与满眼影才核对活动眼皮，窄线留白与铺色调整不同", () => {
   const liner = personalEyeTechniqueFit(style("olive-fine-wing"), metrics, { eyelid: "limited" });
-  assert.equal(liner.area, "upper-detail"); assert.equal(liner.ruleBonus, -1.5);
+  assert.equal(liner.area, "upper-detail"); assert.equal(liner.ruleBonus, -.4);
   assert.match(liner.notes.join(" "), /缩窄线宽.*负空间/);
   const surface = personalEyeTechniqueFit(style("periwinkle-satin"), metrics, { eyelid: "limited" });
   assert.equal(surface.area, "upper-surface"); assert.equal(surface.ruleBonus, -1);

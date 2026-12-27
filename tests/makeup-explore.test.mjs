@@ -59,7 +59,7 @@ test("婚礼复古中式和新旧批次可准确浏览，筛选不改变目录",
   const ids = MAKEUP_STYLES.map(style => style.id);
   const filter = (query, collection = "all") => filterMakeupCatalog(MAKEUP_STYLES, query, "all", collection, "recommended");
   assert.equal(filter("", "latest").length, 40); assert.equal(filter("", "new").length, 20);
-  assert.equal(filter("婚礼").length, 3); assert.ok(filter("复古").length >= 5); assert.equal(filter("中式").length, 3);
+  assert.equal(filter("婚礼").filter(style => !style.referenceBaseId).length, 3); assert.ok(filter("复古").length >= 5); assert.equal(filter("中式").length, 3);
   assert.deepEqual(filter("DENIM WASH", "latest").map(style => style.id), ["denim-wash"]);
   assert.equal(filter("", "trend").length, MAKEUP_STYLES.filter(style => style.sources?.length).length);
   assert.deepEqual(MAKEUP_STYLES.map(style => style.id), ids);

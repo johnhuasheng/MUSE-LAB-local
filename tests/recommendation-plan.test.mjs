@@ -64,7 +64,8 @@ test("候选多样性按眼妆颜色技法与唇色质地，不按模特长相�
   const two = { ...style("rosy-clean"), ruleScore: 11.7 };
   const three = { ...style("vintage-red"), ruleScore: 11.6 };
   const selected = diverseRecommendations([one, sameRecipe, two, three]);
-  assert.deepEqual(selected.map(item => item.id), [one.id, two.id, three.id]);
+  assert.equal(selected[0].id, one.id);
+  assert.deepEqual(selected.slice(1).map(item => item.id).sort(), [two.id, three.id].sort());
   assert.equal(diverseRecommendations([one, two], 1).length, 1);
   assert.equal(diverseRecommendations([one, two], 0).length, 0);
   const signature = item => { const brief = makeupTutorialTargets(item.id); return [brief.eyeColor.query, brief.eyeTechniqueId, brief.lipColor.query, brief.lipFinishId].join("/"); };

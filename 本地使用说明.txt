@@ -1,15 +1,16 @@
 MUSE LAB 本地美妆参考网页
 ==========================
 
-本轮工程精简（2026-10-02；优先于以下历史说明）
+本轮大文件清理（2026-10-09；优先于以下历史说明）
 --------------------------------------------
-当前图库112款。当前流程是浏览器本地分析、本人确认、ChatGPT会员手动出图后导回，不需要Python/CUDA/Stable Diffusion。
-停用的.venv-ai、local-ai-models、local_ai、requirements-ai.txt及旧安装批处理已可恢复归档至：
-C:\Users\HJK\Desktop\vibe coding作品\MUSE-LAB-local-备份\2026-10-02-精简前
-不要按下面历史安装段落重新下载模型。浏览器必需的public/models与public/mediapipe人脸模型和运行文件仍在项目内；原PNG、112款参考图、配方、教程、历史验收均保留。
-本轮以README.md和assets/project-footprint-optimization/README.md的实际验收为准。启动仍双击“启动本地网站.bat”，以终端实际Local地址为准；不要重复开服务。
-归档减小项目目录，不等于释放同磁盘全部空间；未永久删除旧模型。原自动接续目前已暂停，精简后等用户下一步指令。
-以下保留的100款、旧安装方法等是历史快照，不代表当前依赖和数目。
+当前流程仍是浏览器本地分析、本人确认、ChatGPT会员手动出图后导回，不需要Python/CUDA/Stable Diffusion。
+本轮移除以下备份目录中的.venv-ai与local-ai-models两个大型目录；local_ai服务源码、requirements-ai.txt、旧安装批处理、归档清单与清理记录保留：
+.\备份\2026-10-02-精简前
+另清理work/github-complete-2026-10-03/中的七个完整快照压缩分片，以及work/full-package-smoke/与空的work/github-full-verification-20261003/。发布脚本、快照清单与恢复工具保留。
+不要按下面历史安装段落重新下载模型。浏览器必需的public/models与public/mediapipe人脸模型和运行文件、Node依赖、生产构建、网页参考图、原PNG、配方、教程与历史验收均保留。
+本轮删除范围、实际检查与空间统计以README.md和assets/footprint-cleanup-2026-10-09/README.md为准。启动仍双击“启动本地网站.bat”，以终端实际MUSE LAB URL / Local地址为准；不要重复开服务。
+旧备份已不能直接本地还原。维护脚本Audit仍可统计目录；Verify会明确返回旧备份已清理与退出码1，Restore在移动任何组件前拒绝还原。需要历史完整快照时，按docs/完整版本下载与恢复.md重新取得全部分片、校验后恢复到新的空目录，不覆盖当前项目。
+以下保留的历史归档状态、图库数量、测试数量与旧安装方法仅供追溯，不代表本次清理后的状态。
 
 最新更新（2026-10-01 晚间）
 --------------------------

@@ -10,6 +10,9 @@ $projectRoot = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..')).TrimEnd('\
 $expectedRoot = 'C:\Users\HJK\Desktop\vibe coding作品\MUSE-LAB-local'
 $backupRoot = Join-Path $projectRoot '备份\2026-10-02-精简前'
 $manifestPath = Join-Path $backupRoot 'archive-manifest.json'
+$cleanupRecordPath = Join-Path $backupRoot 'cleanup-record.json'
+$cleanupReportPath = Join-Path $projectRoot 'assets\footprint-cleanup-2026-10-09\README.md'
+$restoreGuidePath = Join-Path $projectRoot 'docs\完整版本下载与恢复.md'
 $legacyNames = @('.venv-ai', 'local-ai-models', 'local_ai', 'requirements-ai.txt', '安装本地AI模型.bat')
 if ($projectRoot -cne $expectedRoot) { throw 'This reviewed maintenance script only operates on the original MUSE LAB checkout.' }
 if (-not $backupRoot.StartsWith($projectRoot + '\备份\', [StringComparison]::OrdinalIgnoreCase)) { throw 'The backup must stay inside the reviewed inactive archive directory.' }
@@ -65,6 +68,25 @@ function Assert-LegacyInactive {
 if ($Mode -eq 'Audit') {
     Measure-Project | ConvertTo-Json -Depth 5
     exit 0
+}
+
+if ($Mode -in @('Verify', 'Restore') -and (Test-Path -LiteralPath $cleanupRecordPath)) {
+    [void](Assert-SafePath $cleanupRecordPath $backupRoot)
+    $cleanupRecord = Get-Content -LiteralPath $cleanupRecordPath -Raw | ConvertFrom-Json
+    if ($cleanupRecord.State -ne 'legacy-binaries-removed') { throw 'Unrecognized cleanup record; inspect it before verifying or restoring the legacy archive.' }
+    if ($Mode -eq 'Restore') {
+        throw "旧备份的 Python 环境与模型权重已清理，无法在本地还原；未移动任何旧组件。如需历史完整快照，请按历史 Release 恢复指南下载并校验分片，恢复到新的空目录：$restoreGuidePath。清理记录：$cleanupReportPath"
+    }
+    [pscustomobject]@{
+        Pass = $false
+        State = $cleanupRecord.State
+        LocalRestoreAvailable = $false
+        Message = '旧备份的大型运行环境与模型权重已清理，原完整性校验不再适用；本次没有验证当前网页素材，也不能从本地旧备份还原。'
+        CleanupRecord = $cleanupRecordPath
+        CleanupReport = $cleanupReportPath
+        RecoveryGuide = $restoreGuidePath
+    } | ConvertTo-Json -Depth 3
+    exit 1
 }
 
 if ($Mode -eq 'Archive') {

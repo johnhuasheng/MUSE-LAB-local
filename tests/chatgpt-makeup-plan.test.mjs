@@ -18,7 +18,7 @@ const metrics = { faceRatio: 1.2, lowerFace: .38, eyeSpacing: .22, eyeSpan: .2, 
 test("四十种妆容产生不同的四区域目标，不再拼接易冲突的教程步骤", () => {
   const plans = MAKEUP_STYLES.map((style) => createChatGPTMakeupPlan({ ...base, style }));
   assert.equal(new Set(plans.map((plan) => plan.prompt)).size, MAKEUP_STYLES.length);
-  assert.equal(new Set(plans.map((plan) => plan.visualTargets[0].target)).size, MAKEUP_STYLES.length);
+  assert.equal(new Set(plans.map((plan) => plan.visualTargets[0].target)).size, MAKEUP_STYLES.filter(style => !style.referenceBaseId).length);
   for (let i = 0; i < plans.length; i++) {
     assert.equal(plans[i].version, "3");
     assert.equal(plans[i].title, MAKEUP_STYLES[i].name);

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { ArrowRight, Check, Copy, Download, ExternalLink, ImagePlus, LoaderCircle, ShieldCheck, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
@@ -69,7 +69,7 @@ function CorrectionPanel({ plan, feedback, onFeedbackChange, compact = false, st
   </div>;
 }
 
-export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, metrics, faceShape, fullness = "unspecified", referenceLabel, personalPlacementNotes = [], geometryReliable = true, contourReliable = true, configurationKey, onImport, onInvalidate }: {
+export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, metrics, faceShape, fullness = "unspecified", referenceLabel, personalPlacementNotes = [], geometryReliable = true, contourReliable = true, configurationKey, isActive = true, onImport, onInvalidate }: {
   photoUrl: string;
   photoName: string;
   style: RankedMakeupStyle;
@@ -82,6 +82,7 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
   geometryReliable?: boolean;
   contourReliable?: boolean;
   configurationKey?: string;
+  isActive?: boolean;
   onImport: (result: { blob: Blob; title: string; fileName: string; planId: string }) => void;
   onInvalidate: () => void;
 }) {
@@ -120,6 +121,7 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
   const readVersionRef = useRef(0);
   const configurationRef = useRef(configurationKey);
   const referenceReadVersionRef = useRef(0);
+  const [lastActive, setLastActive] = useState(isActive);
   const includeHair = editScope !== "makeup-only";
   const styleHair = style.hairPreset && style.hairPreset in HAIR_PRESETS ? style.hairPreset as HairPresetId : STYLE_HAIR_PRESETS[style.id] || "natural-layers";
   const fit = combineFaceFit(faceShape, fullness);
@@ -161,6 +163,16 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
     setCandidateFeedback(EMPTY_FEEDBACK);
     setReadingImage(false);
   }, []);
+
+  // Navigation keeps the draft and approval, but closes temporary dialogs.
+  // A pending result read may not reopen its portal over another page.
+  useLayoutEffect(() => {
+    if (!isActive) {
+      readVersionRef.current++;
+      if (candidateUrlRef.current) URL.revokeObjectURL(candidateUrlRef.current);
+      candidateUrlRef.current = null;
+    }
+  }, [isActive]);
 
   const invalidate = useCallback(() => {
     closeCandidate();
@@ -273,6 +285,18 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
     closeCandidate();
   }
 
+  if (lastActive !== isActive) {
+    setLastActive(isActive);
+    if (!isActive) {
+      setConfirmationOpen(false);
+      setConsent(false);
+      setCandidate(null);
+      setCandidateChecks(EMPTY_CHECKS);
+      setCandidateFeedback(EMPTY_FEEDBACK);
+      setReadingImage(false);
+    }
+  }
+
   return <section className="chatgpt-image-studio" aria-label="ChatGPT 会员妆后图工作台">
     <div className="image-studio-heading">
       <div><span className="advice-kicker">CHATGPT / 双图编辑 · 手动导回</span><h3>保留你的脸，明确换一套妆。</h3></div>
@@ -381,7 +405,7 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
     {error && <p className="image-studio-error" role="alert">{error}</p>}
     <p className="image-studio-limit">使用你自己的 ChatGPT 会员；生图能力和额度以账号当前显示为准。双图和区域目标能减少歧义，但不保证身份完全一致或实际上妆效果。网页不自动验证“最适合”，也不能自动读取你的 ChatGPT 对话或取回图片。</p>
 
-    <Dialog open={confirmationOpen} onOpenChange={setConfirmationOpen}>
+    <Dialog open={confirmationOpen && isActive} onOpenChange={setConfirmationOpen}>
       <DialogContent className="makeup-confirm-dialog"><DialogHeader><DialogTitle>确认这次妆发方案</DialogTitle><DialogDescription>这一步不发送照片。由你在 ChatGPT 手动上传对应图片并请求编辑。</DialogDescription></DialogHeader>
         <div className={`makeup-confirm-summary${referenceUrl ? " has-reference" : ""}`}>
           {/* Browser-memory photo must not go through an image optimization service. */}
@@ -400,7 +424,7 @@ export function ChatGPTMakeupStudio({ photoUrl, photoName, style, preferences, m
         <div className="generation-dialog-actions"><Button variant="outline" className="pill-button outline-button" onClick={() => setConfirmationOpen(false)}>返回修改</Button><Button className="pill-button" disabled={!consent || readingReference} onClick={approvePlan}>确认这套妆发方案 <ArrowRight /></Button></div>
       </DialogContent>
     </Dialog>
-    <Dialog open={Boolean(candidate)} onOpenChange={(open) => { if (!open) closeCandidate(); }}>
+    <Dialog open={Boolean(candidate) && isActive} onOpenChange={(open) => { if (!open) closeCandidate(); }}>
       <DialogContent className="makeup-confirm-dialog makeup-return-dialog"><DialogHeader><DialogTitle>{candidate?.stage === "hair" ? "导回第二轮，核对妆容保留与发型" : "导回前，核对人物与妆效"}</DialogTitle><DialogDescription>网页只读取文件，不会自动判断结果是否满意。符合预期可完成核对后导回；如有问题，可选择具体原因或填写其他问题，再复制纠偏指令。</DialogDescription></DialogHeader>
         <div className={`return-image-check${approvedPlan?.referenceUrl ? " has-reference" : ""}${candidate?.stage === "hair" ? " has-makeup-base" : ""}`}>
           <figure>

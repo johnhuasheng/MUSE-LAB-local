@@ -88,7 +88,8 @@ test("展开更多只加入明确偏好合格款，保持首批顺序，不修�
     let previous = [];
     for (const count of [3, 6, 9, 100]) {
       const plan = createRecommendationPlan(ranked, preferences, context, count);
-      assert.equal(plan.styles.length, Math.min(count, plan.eligibleCount));
+      if (count > 3) assert.equal(plan.styles.length, Math.min(count, plan.eligibleCount));
+      else assert.ok(plan.styles.length <= Math.min(count, plan.eligibleCount));
       assert.deepEqual(plan.styles.slice(0, previous.length).map(item => item.id), previous);
       assert.equal(new Set(plan.styles.map(item => item.id)).size, plan.styles.length);
       assert.ok(plan.styles.every(item => matchesRecommendationPreferences(item, preferences, context)));

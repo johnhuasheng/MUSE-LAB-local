@@ -1,0 +1,155 @@
+/* Modern beauty studio: cool white, charcoal type and rose accents. */
+.muse-app {
+  --ws-bg: #f5f6f8;
+  --ws-surface: #fff;
+  --ws-ink: #24252b;
+  --ws-muted: #76777f;
+  --ws-line: #e7e8ec;
+  --ws-accent: #b93461;
+  --ws-dark: #992348;
+  --ws-soft: #faeaf0;
+  background: radial-gradient(ellipse at 5% 0%, #fceff4 0, transparent 38rem), var(--ws-bg);
+}
+.muse-app button:focus-visible, .muse-app a:focus-visible, .muse-app input:focus-visible, .muse-app select:focus-visible { outline-color: #c75079; }
+.muse-app .workspace-content { padding-top: 28px; }
+.muse-app .workspace-header { background: #ffffffed; border-color: #e8e9ed; }
+.muse-app .workspace-brand { color: #202127; letter-spacing: .055em; }
+.muse-app .workspace-brand-mark { background: #272830; border-radius: 12px; box-shadow: none; }
+.muse-app .workspace-brand small { color: #85868f; letter-spacing: .025em; }
+.muse-app .workspace-header nav button { color: #73747d; border-radius: 8px; }
+.muse-app .workspace-header nav button[aria-current="page"] { background: #faeaf0; color: #ae305c; }
+.muse-app .workspace-header nav button:hover { background: #f8edf1; }
+.muse-app .workspace-header nav b { color: #ae305c; }
+.muse-app .workspace-local { color: #8d8e96; }
+.muse-app .workspace-primary { background: #b93461; border-color: #b93461; border-radius: 8px; box-shadow: 0 5px 15px #b934611a; }
+.muse-app .workspace-primary:hover { background: #992348; border-color: #992348; }
+.muse-app .workspace-secondary { background: white; color: #a12c53; border-color: #e8ced8; }
+.muse-app .workspace-secondary:hover { background: #fcf0f4; }
+.muse-app .workspace-text-button { color: #ae305c; }
+.muse-app .workspace-kicker { color: #ae305c; }
+
+.discovery-cover { position: relative; display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; align-items: center; padding: 24px; margin-bottom: 28px; overflow: hidden; border: 1px solid #fff; border-radius: 20px; background: #fff; box-shadow: 0 8px 36px #25283404; }
+.discovery-cover-copy { padding: 20px 12px 20px 22px; min-width: 0; }
+.discovery-cover-eyebrow { display: flex; align-items: center; gap: 9px; color: #a92e57; font-size: 10px; font-weight: 650; letter-spacing: .18em; margin: 0 0 22px; }
+.discovery-cover-eyebrow > span { height: 6px; width: 6px; border-radius: 50%; background: #c84873; }
+.discovery-cover h1 { font-family: inherit; font-size: clamp(38px,4.2vw,58px); font-weight: 750; line-height: 1.23; letter-spacing: -.055em; margin: 0; color: #24252b; }
+.discovery-cover h1 > span { display: block; color: #b93461; }
+.discovery-cover-description { margin: 23px 0 25px; color: #7d7e87; font-size: 13px; line-height: 1.95; }
+.discovery-cover-actions { display: flex; align-items: center; gap: 20px; }
+.muse-app .discovery-cover-actions .workspace-primary { padding: 12px 17px; font-size: 13px; font-weight: 650; }
+.discovery-cover-browse { display: inline-flex; align-items: center; gap: 7px; border: 0; border-bottom: 1px solid #cdd0d7; background: none; color: #595c66; padding: 8px 0; font-size: 12px; }
+.discovery-cover-browse:hover { color: #b93461; border-color: #b93461; }
+.discovery-cover-note { margin: 22px 0 0; font-size: 10px; letter-spacing: .025em; color: #9597a0; }
+.discovery-cover-art { display: grid; grid-template-columns: 1fr 1fr; gap: 13px; height: 360px; min-width: 0; }
+.discovery-cover-portrait { position: relative; display: block; padding: 0; overflow: hidden; border: 0; border-radius: 12px; background: #e9e9ed; text-align: left; isolation: isolate; }
+.discovery-cover-portrait-1 { margin-bottom: 19px; }
+.discovery-cover-portrait-2 { margin-top: 19px; }
+.discovery-cover-portrait img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: center 28%; transition: transform .35s; }
+.discovery-cover-portrait:hover img { transform: scale(1.035); }
+.discovery-cover-image-tag { position: absolute; top: 15px; left: 15px; color: #fff; background: #29283255; border: 1px solid #ffffff55; border-radius: 4px; padding: 4px 7px; font-size: 8px; letter-spacing: .1em; backdrop-filter: blur(8px); }
+.discovery-cover-caption { display: flex; align-items: center; justify-content: space-between; gap: 8px; position: absolute; bottom: 0; left: 0; right: 0; padding: 38px 17px 17px; color: white; background: linear-gradient(transparent,#24222daa); }
+.discovery-cover-caption small { display: block; font-size: 8px; letter-spacing: .06em; color: #ffffffca; margin-bottom: 4px; }
+.discovery-cover-caption strong { font-size: 15px; font-weight: 600; }
+.discovery-cover-image-arrow { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #ffffffeb; color: #343139; flex-shrink: 0; }
+#discover-looks { scroll-margin-top: 98px; }
+
+.muse-app .look-filter-panel { background: white; border-color: #e7e8ec; border-radius: 12px; box-shadow: none; }
+.muse-app .look-search { background: #f6f7f9; border-color: #edeef1; color: #989ba5; border-radius: 8px; }
+.muse-app .look-search input::placeholder { color: #989ba5; }
+.muse-app .look-search:focus-within { border-color: #c9698b; box-shadow: 0 0 0 3px #b934610b; }
+.muse-app .look-filter-toggle { background: white; border-color: #e2e4e9; color: #626670; border-radius: 8px; }
+.muse-app .look-filter-toggle[aria-expanded="true"] { background: #faeaf0; border-color: #d889a5; color: #a22c53; }
+.muse-app .look-filter-toggle > span { color: #8e909a; }
+.muse-app .look-filter-toggle b { background: #b93461; }
+.muse-app .look-category-row button { color: #797c86; }
+.muse-app .look-category-row button[aria-pressed="true"] { background: #b93461; color: white; }
+.muse-app .look-category-row button:hover:not([aria-pressed="true"]) { background: #f9edf1; color: #a22c53; }
+.muse-app .look-active-filters button { background: #faeaf0; color: #a22c53; }
+.muse-app .look-extra-filters { border-color: #e8e9ed; }
+.muse-app .look-extra-filters select { border-color: #e2e4e9; background: white; color: #626670; }
+.muse-app .look-results-heading > p { color: #40434c; }
+.muse-app .look-results-heading strong { background: #f7e8ee; color: #ae305c; }
+.muse-app .look-results-heading span { color: #92949e; }
+.muse-app .look-card { background: white; border-color: #e5e7eb; border-radius: 12px; box-shadow: none; }
+.muse-app .look-card:hover { box-shadow: 0 9px 25px #282d3b0d; transform: translateY(-3px); }
+.muse-app .look-card-photo { background: #e9e9ed; }
+.muse-app .look-card-title button { color: #343640; }
+.muse-app .look-card-title svg { color: #a8aab3; }
+.muse-app .look-card-info > p, .muse-app .look-card-meta, .muse-app .look-card-info > small { color: #868995; }
+.muse-app .look-card-info { padding-top: 17px; }
+.muse-app .look-card-meta { border-color: #eef0f3; }
+.muse-app .look-bookmark { background: #ffffffed; color: #777b87; }
+.muse-app .look-bookmark[aria-pressed="true"] { background: #b93461; color: white; }
+.muse-app .look-photo-label { color: #606571; background: #fffffff0; }
+.muse-app .look-card-actions button { border-color: #e4e6ec; color: #717581; background: white; }
+.muse-app .look-card-actions button:first-child { background: #faedf2; border-color: #faedf2; color: #ae305c; }
+.muse-app .look-card-actions button[aria-pressed="true"] { background: #b93461; border-color: #b93461; color: white; }
+.muse-app .look-card-actions button:hover { border-color: #d889a5; }
+.muse-app .comparison-tray { border-color: #e5d2dc; background: white; box-shadow: 0 6px 32px #3025331c; }
+.muse-app .workspace-footer { color: #9395a0; border-color: #e4e6ec; }
+.muse-app .workspace-footer a { color: #777b87; }
+.look-detail-dialog .workspace-primary, .look-comparison-dialog .workspace-primary, .tutorial-detail-actions .workspace-primary { background: #b93461; border-color: #b93461; }
+.look-detail-dialog .workspace-primary:hover, .look-comparison-dialog .workspace-primary:hover { background: #992348; border-color: #992348; }
+.look-detail-dialog .workspace-text-button, .look-detail-dialog .workspace-secondary { color: #ae305c; }
+
+@media (max-width: 1000px) {
+  .discovery-cover { grid-template-columns: 1fr 1.05fr; gap: 18px; padding: 19px; }
+  .discovery-cover-copy { padding-left: 12px; }
+  .discovery-cover-art { height: 337px; gap: 10px; }
+  .discovery-cover-actions { gap: 15px; }
+  .discovery-cover-actions .workspace-primary > svg:first-child { display: none; }
+  .discovery-cover-image-tag { top: 11px; left: 11px; font-size: 7px; }
+  .discovery-cover-caption { padding: 32px 12px 13px; }
+  .discovery-cover-caption strong { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .discovery-cover { gap: 12px; padding: 16px; border-radius: 15px; }
+  .discovery-cover-copy { padding: 10px 4px; }
+  .discovery-cover h1 { font-size: 37px; }
+  .discovery-cover-eyebrow { font-size: 8px; letter-spacing: .12em; margin-bottom: 17px; }
+  .discovery-cover-description { font-size: 11px; margin: 17px 0; }
+  .discovery-cover-art { height: 295px; }
+  .discovery-cover-actions { gap: 12px; }
+  .muse-app .discovery-cover-actions .workspace-primary { padding: 11px 12px; font-size: 11px; }
+  .discovery-cover-browse { font-size: 11px; }
+  .discovery-cover-note { font-size: 9px; margin-top: 17px; }
+  .discovery-cover-image-tag { display: none; }
+  .discovery-cover-image-arrow { width: 25px; height: 25px; }
+}
+@media (max-width: 600px) {
+  .muse-app .workspace-header nav { background: #fffffff5; border-color: #e5e7ec; }
+  .muse-app .workspace-content { padding-top: 16px; }
+  .discovery-cover { grid-template-columns: 1fr; gap: 20px; padding: 23px 20px 16px; margin-bottom: 20px; }
+  .discovery-cover-copy { padding: 0; }
+  .discovery-cover h1 { font-size: 34px; letter-spacing: -.045em; line-height: 1.3; }
+  .discovery-cover h1 > span { display: inline; }
+  .discovery-cover-eyebrow { margin-bottom: 14px; }
+  .discovery-cover-description { font-size: 12px; margin: 14px 0 18px; line-height: 1.8; }
+  .discovery-cover-description br { display: none; }
+  .discovery-cover-note { display: none; }
+  .discovery-cover-actions { gap: 20px; }
+  .muse-app .discovery-cover-actions .workspace-primary { font-size: 12px; }
+  .discovery-cover-art { height: 212px; gap: 10px; }
+  .discovery-cover-portrait { border-radius: 8px; }
+  .discovery-cover-portrait-1 { margin-bottom: 12px; }
+  .discovery-cover-portrait-2 { margin-top: 12px; }
+  .discovery-cover-caption { padding: 26px 10px 10px; }
+  .discovery-cover-caption small { font-size: 7px; margin-bottom: 2px; }
+  .discovery-cover-caption strong { font-size: 12px; }
+  .discovery-cover-image-arrow { width: 24px; height: 24px; }
+  .discovery-cover-image-arrow svg { width: 14px; }
+  #discover-looks { scroll-margin-top: 16px; }
+}
+@media (max-width: 360px) {
+  .discovery-cover { padding: 21px 15px 14px; }
+  .discovery-cover h1 { font-size: 29px; }
+  .discovery-cover-description { font-size: 11px; }
+  .discovery-cover-art { height: 190px; gap: 8px; }
+  .discovery-cover-caption { padding: 24px 8px 9px; }
+  .discovery-cover-caption strong { font-size: 11px; }
+  .discovery-cover-image-arrow { width: 20px; height: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .discovery-cover-portrait img, .muse-app .look-card { transition: none; }
+  .discovery-cover-portrait:hover img, .muse-app .look-card:hover { transform: none; }
+}
